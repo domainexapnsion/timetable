@@ -232,9 +232,9 @@
 ## 📅 Daily Timetable — 30-Nov-2026 (Monday) 🩺 Block 2 Posting Begins
 * **09:00 AM – 10:00 AM:** Medicine Lecture — Investigations & treatment of GI bleed & Acid Peptic disease (Faculty: Dr. Swapnil | Venue: Room 502)
 * **10:00 AM – 01:00 PM:** Community Medicine Posting
-* **01:00 PM – 02:00 PM:** General Surgery (SGD/SDL) — Shock Resuscitation & Fluid Management (Venue: Room 502)
+* **01:00 PM – 02:00 PM:** General Surgery (SGD/SDL) — Blood transfusions (Faculty: Lect. Of Dr. JSP Unit | Venue: Room 502)
 * **02:00 PM – 03:00 PM:** FMT Lecture — Firearm injuries - I: Types of firearms (Smooth bore & Rifled), Ammunition, Cartridges, Projectiles (Faculty: Dr. Vaibhav Sharma | Venue: Room 402/502)
-* **03:00 PM – 04:00 PM:** Community Medicine Lecture — Concept of Health Care Delivery System in India (CM 17.3, 17.5) (Faculty: Dr. Pranita Dharmadhikari | Venue: Room 402/502)
+* **03:00 PM – 04:00 PM:** Community Medicine Lecture — Noise Pollution and Radiation Pollution [CM 3.1, CM 8.3] (Faculty: Dr. Roshni Remold | Venue: Room 402/502)
 
 ---
 
@@ -248,7 +248,8 @@
 * **10:00 AM – 01:00 PM:** Clinical Posting — ENT Posting **OT Day** (Roll 38–56: Operation Theatre)
 * **01:00 PM – 02:00 PM:** FMT Lecture / Practical (Venue: Room 402)
 * **02:00 PM – 03:00 PM:** General Surgery (SGD/SDL) — Clinical features of shock & appropriate treatment (Faculty: Lect. Of Dr. JSP Unit | Venue: Room 402)
-* *Note:* Conducted order: FMT held at 01:00 PM – 02:00 PM; General Surgery taken at 02:00 PM – 03:00 PM (matching Surgery SGD matrix). Morning 09:00 AM FMT was not held; Community Medicine 03:00 PM – 04:00 PM was cancelled/dismissed.
+* **03:00 PM – 04:00 PM:** Community Medicine Lecture — Air Pollution, Water Pollution and National Pollution Control Board (NPCB) [CM 3.1, CM 8.3] (Faculty: Dr. Komal Dhumal | Venue: Room 402)
+* *Note:* Conducted order: FMT held at 01:00 PM – 02:00 PM; General Surgery taken at 02:00 PM – 03:00 PM; Community Medicine held at 03:00 PM – 04:00 PM. Morning 09:00 AM FMT was not held.
 
 ---
 
