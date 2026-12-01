@@ -58,10 +58,10 @@
   - 10:00 AM – 01:00 PM: Clinical Posting
   - 01:00 PM – 02:00 PM: Ophthalmology
 * **Friday:**
-  - 09:00 AM – 10:00 AM: FMT
+  - 09:00 AM – 10:00 AM: FMT (SGL)
   - 10:00 AM – 01:00 PM: Clinical Posting
-  - 01:00 PM – 02:00 PM: General Surgery
-  - 02:00 PM – 03:00 PM: Community Medicine
+  - 02:00 PM – 03:00 PM: General Surgery (SGD/SDL)
+  - 03:00 PM – 04:00 PM: Community Medicine
 * **Saturday:**
   - 09:00 AM – 10:00 AM: Paediatrics ⚠️ *(Not commenced until further notice — awaiting schedule)*
   - 10:00 AM – 01:00 PM: Clinical Posting
@@ -196,34 +196,34 @@
 ---
 
 ## 📅 Daily Timetable — 04-Dec-2026 (Friday)
-* **09:00 AM – 10:00 AM:** FMT (SGL Practical / Tutorial) — Regional Injuries: Head injuries, scalp wounds, skull fractures, intracranial haemorrhages, coup & contrecoup injuries (Faculty: Dr. Digvijay Jadhav | Venue: Room 402/502)
-* **10:00 AM – 01:00 PM:** Clinical Posting — Community Medicine Clerkship-2 (Batch B, Venue: 506/IDSP Hall): Introduction to Public Health Administration & Mumbai Public Health System (SGT 13, SGT 14); Public Health visit to MOH (SGT 15/DOAP, SGT 16/DOAP, SGT 17/DOAP) — UG Teaching Team
-* **01:00 PM – 02:00 PM:** General Surgery Lecture — Principles of Laparoscopic & Robotic Surgery (Venue: Room 402)
-* **02:00 PM – 03:00 PM:** Community Medicine Lecture — Health Planning & Management in India (Venue: Room 402)
+* **09:00 AM – 10:00 AM:** FMT (SGL) — Regional Injuries: Describe and discuss regional injuries to head (Scalp wounds, fracture skull, intracranial haemorrhages, coup and contrecoup injuries), neck, chest, abdomen, limbs, genital organs, spinal cord and skeleton (Faculty: Dr. Digvijay Jadhav | Venue: Room 402/502)
+* **10:00 AM – 01:00 PM:** Clinical Posting — Community Medicine Clerkship-2 (Batch B, Venue: 506/IDSP Hall): Introduction to Public Health Administration & Mumbai Public Health System (10–11 AM, SGT 13, SGT 14); Public Health visit to MOH (11 AM–1 PM, SGT 15/DOAP, SGT 16/DOAP, SGT 17/DOAP) — UG Teaching Team
+* **02:00 PM – 03:00 PM:** General Surgery (SGD/SDL) — Burns (Faculty: Lect. Of Dr. RGP Unit | Venue: Room 402)
+* **03:00 PM – 04:00 PM:** Community Medicine Lecture — National Mental Health Programme [CM 15.1] (Faculty: Dr. Rujuta Hadaye / Dr. Subhasri Subhadarsini | Venue: Room 402)
 
 ---
 
 ## 📅 Daily Timetable — 03-Dec-2026 (Thursday)
-* **09:00 AM – 10:00 AM:** ENT Lecture — Facial Nerve Anatomy & Bell's Palsy (Venue: Room 402)
+* **09:00 AM – 10:00 AM:** ENT Lecture — Facial Nerve Anatomy, Topodiagnosis & Facial Nerve Palsy (Faculty: Dr. Siva | Venue: Room 402)
 * **10:00 AM – 01:00 PM:** Clinical Posting — Community Medicine Clerkship-2 (Batch B, Venue: 506/IDSP Hall): Biostats lecture series I: 1. Standard Error of Mean; 2. Standard Error of Proportion (SGT 10, SGT 11, SGT 12) — Dr. Komal Dhumal
-* **01:00 PM – 02:00 PM:** Ophthalmology Lecture — Non-infective Conjunctivitis (Faculty: Dr. Anujja | Venue: Room 402)
+* **01:00 PM – 02:00 PM:** Ophthalmology Lecture — Non-infective Conjunctivitis (Faculty: Dr. Anujja | Venue: Room 302/402)
 
 ---
 
 ## 📅 Daily Timetable — 02-Dec-2026 (Wednesday)
 * **09:00 AM – 10:00 AM:** General Surgery Lecture — Informed Consent in Surgery (Faculty: Dr. Asma Khalife | Venue: Room 502)
 * **10:00 AM – 01:00 PM:** Clinical Posting — Community Medicine Clerkship-2 (Batch B, Venue: 506/IDSP Hall): Case Presentation 1 ANC (10–11 AM, SGT 7/DOAP); Case Presentation 2 PNC (11 AM–12 PM, SGT 8/DOAP); Discussion on ANC/PNC (12–1 PM, SGT 9) — Dr. Rashmi Sawant
-* **01:00 PM – 02:00 PM:** FMT Lecture — Firearm injuries - II: Wound ballistics, Range of fire, Entry & Exit wounds, Gunshot residues (Faculty: Dr. Vaibhav Sharma | Venue: Room 402/502)
-* **02:00 PM – 03:00 PM:** Obstetrics & Gynaecology (OBGY) Lecture — Abnormal Puerperium & Puerperal Sepsis (Venue: Room 502)
-* **03:00 PM – 04:00 PM:** Medicine Lecture (SDL 2) — Cholelithiasis & Cholecystitis (Faculty: Dr. Prakruti | Venue: Room 502)
+* **01:00 PM – 02:00 PM:** FMT Lecture — Firearm injuries - II: Wound ballistics, blast injuries, preservation & dispatch of trace evidences, confirmation tests (Faculty: Dr. Vaibhav Sharma | Venue: Room 402/502)
+* **02:00 PM – 03:00 PM:** Obstetrics & Gynaecology (OBGY) Lecture — Rh-Negative Pregnancy & Isoimmunization (OG 12.1) (Faculty: Dr. Aishwarya | Venue: Room 502)
+* **03:00 PM – 04:00 PM:** Medicine Lecture (SDL 2) — Cholelithiasis & Cholecystitis (Faculty: Dr. Prakruti | Venue: Room 502/302)
 
 ---
 
-## 📅 Daily Timetable — 01-Dec-2026 (Tuesday) ✅ Swapped (9–10 AM PSM ↔ 1–2 PM OBGY)
+## 📅 Daily Timetable — 01-Dec-2026 (Tuesday) ✅ Verified Actual Conducted
 * **08:00 AM – 09:00 AM:** Ophthalmology Lecture — Infective Conjunctivitis (Faculty: Dr. Shraddha | Venue: Room 402)
-* **09:00 AM – 10:00 AM:** Community Medicine Lecture — National Tuberculosis Elimination Programme (NTEP) [CM 8.3] (Faculty: Dr. Subhankar Padhi | Venue: Room 402) *(Swapped from 01:00 PM – 02:00 PM with OBGY)*
+* **09:00 AM – 10:00 AM:** Community Medicine Lecture — National Tuberculosis Elimination Programme (NTEP) [CM 8.3] (Faculty: Dr. Subhankar Padhi | Venue: Room 402) *(Swapped from 01:00 PM – 02:00 PM)*
 * **10:00 AM – 01:00 PM:** Clinical Posting — Community Medicine Clerkship-2 (Batch B, Venue: 506/IDSP Hall): Overview to Family Planning and National Programme (10–11 AM, SGT 4); Mechanism of action, advantages, disadvantages, and eligibility criteria for all Methods (11 AM–12 PM, SGT 5); Demonstration of FP models, Counselling protocols (12–1 PM, SGT 6/DOAP) — Dr. Aman Mhaske
-* **01:00 PM – 02:00 PM:** Obstetrics & Gynaecology (OBGY) Lecture — Antepartum Haemorrhage: Placenta Praevia (OG 10.1) (Faculty: Dr. Vandana | Venue: Room 402) *(Swapped from 09:00 AM – 10:00 AM with Community Medicine)*
+* **01:00 PM – 02:00 PM:** Obstetrics & Gynaecology (OBGY) — ❌ Not conducted (Scheduled: Antepartum Haemorrhage: Placenta Praevia [OG 10.1] — Dr. Vandana)
 * **02:00 PM – 03:00 PM:** ENT Lecture — Otosclerosis & Stapedectomy (Faculty: Dr. Meena Kale | Venue: Room 402)
 * **03:00 PM – 04:00 PM:** Paediatrics — Not conducted (Awaiting schedule / Not commenced) ⚠️
 
@@ -981,38 +981,38 @@
 * **Tuesdays:** 08:00 AM – 09:00 AM (Lecture Hall 302 / 402)
 * **Thursdays:** 01:00 PM – 02:00 PM (Lecture Hall 402 / 302)
 
-### Phase 1: Core Didactic Lecture Matrix (28 Lectures)
+### Phase 1: Core Didactic Lecture Matrix (30 Lectures)
 
-* **01 • 27-Oct-2026 (Tue, 8–9 AM):** Physiology of Vision — Dr. Sanoja
-* **02 • 29-Oct-2026 (Thu, 1–2 PM):** Refractive Errors: Myopia & Astigmatism — Dr. Rashmi
-* **03 • 03-Nov-2026 (Tue, 8–9 AM):** Hypermetropia, Accommodation & Presbyopia — Dr. Salma
-* **04 • 05-Nov-2026 (Thu, 1–2 PM):** Refractive Surgery — Dr. Twinkle
-* **05 • 17-Nov-2026 (Tue, 8–9 AM):** Eyelid & Adnexa: Hordeolum Externum/Internum, Blepharitis — Dr. Rashmi
-* **06 • 19-Nov-2026 (Thu, 1–2 PM):** Eyelid Malpositions: Ptosis, Entropion, Ectropion, Lid Lag, Lagophthalmos — Dr. Rashmi
-* **07 • 26-Nov-2026 (Thu, 1–2 PM):** Proptosis: Etiology, Clinical Features & Management — Dr. Darshana ma'am / Dr. Rashmi
+* **01 • 27-Oct-2026 (Tue, 8–9 AM):** Physiology of vision — Dr. Sanoja
+* **02 • 29-Oct-2026 (Thu, 1–2 PM):** Myopia, Astigmatism — Dr. Rashmi
+* **03 • 03-Nov-2026 (Tue, 8–9 AM):** Hypermetropia, Accommodation, Presbyopia — Dr. Salma
+* **04 • 05-Nov-2026 (Thu, 1–2 PM):** Refractive surgery — Dr. Twinkle
+* **05 • 17-Nov-2026 (Tue, 8–9 AM):** Lid and adnexa including Hordeolum externum / internum, blepharitis, preseptal cellulitis, dacryocystitis, hemangioma, dermoid — Dr. Rashmi
+* **06 • 19-Nov-2026 (Thu, 1–2 PM):** Lid and adnexa including ptosis, entropion, ectropion, lid lag, lagophthalmos — Dr. Rashmi
+* **07 • 26-Nov-2026 (Thu, 1–2 PM):** Proptosis — Dr. Darshana ma'am / Dr. Rashmi
 * **08 • 01-Dec-2026 (Tue, 8–9 AM):** Infective Conjunctivitis — Dr. Shraddha
-* **09 • 03-Dec-2026 (Thu, 1–2 PM):** Non-Infective Conjunctivitis & Allergic Conjunctivitis — Dr. Anuja
-* **10 • 08-Dec-2026 (Tue, 8–9 AM):** Dry Eye Syndrome — Dr. Sanoja
-* **11 • 10-Dec-2026 (Thu, 1–2 PM):** Corneal Ulcer: Bacterial, Fungal & Viral — Dr. Salma
+* **09 • 03-Dec-2026 (Thu, 1–2 PM):** Non-infective Conjunctivitis — Dr. Anujja
+* **10 • 08-Dec-2026 (Tue, 8–9 AM):** Dry eye — Dr. Sanoja
+* **11 • 10-Dec-2026 (Thu, 1–2 PM):** Corneal ulcer — Dr. Salma
 * **12 • 15-Dec-2026 (Tue, 8–9 AM):** Infective Keratitis — Dr. Twinkle
-* **13 • 17-Dec-2026 (Thu, 1–2 PM):** Non-Infective Keratitis — Dr. Twinkle
-* **14 • 22-Dec-2026 (Tue, 8–9 AM):** Corneal Blindness: Burden, Causes & Prevention — Dr. Salma
-* **15 • 24-Dec-2026 (Thu, 1–2 PM):** Keratoplasty: Principles & Techniques — Dr. Rashmi
-* **16 • 29-Dec-2026 (Tue, 8–9 AM):** Eye Donation & Eye Banking Regulations — Dr. Shraddha
-* **17 • 31-Dec-2026 (Thu, 1–2 PM):** Uveitis: Acute vs Chronic, Granulomatous vs Non-Granulomatous — Dr. Darshana ma'am
-* **18 • 05-Jan-2027 (Tue, 8–9 AM):** Uveitis: Specific Types & Complications — Dr. Darshana ma'am
-* **19 • 07-Jan-2027 (Thu, 1–2 PM):** Aqueous Humour Dynamics, IOP Measurement & Angle Assessment — Dr. Sanoja
-* **20 • 12-Jan-2027 (Tue, 8–9 AM):** Primary Open Angle Glaucoma (POAG) & Visual Field Defects — Dr. Anuja
-* **21 • 14-Jan-2027 (Thu, 1–2 PM):** Primary Angle Closure Glaucoma (PACG) & Secondary Glaucomas — Dr. Salma
-* **22 • 19-Jan-2027 (Tue, 8–9 AM):** Congenital Glaucoma & Developmental Anomalies — Dr. Rashmi
-* **23 • 28-Jan-2027 (Thu, 1–2 PM):** Cataract: Etiopathogenesis, Stages of Maturation & Complications — Dr. Twinkle
-* **24 • 02-Feb-2027 (Tue, 8–9 AM):** Cataract Surgery: Modern Techniques & IOL Types — Dr. Shraddha
-* **25 • 04-Feb-2027 (Thu, 1–2 PM):** Vascular Diseases of Retina: Diabetic & Hypertensive Retinopathy — Dr. Darshana ma'am
-* **26 • 09-Feb-2027 (Tue, 8–9 AM):** Fundus Examination Techniques & Retinal Detachment — Dr. Sanoja
-* **27 • 11-Feb-2027 (Thu, 1–2 PM):** Optic Nerve Diseases: Papilloedema, Optic Neuritis & Atrophy — Dr. Salma
-* **28 • 16-Feb-2027 (Tue, 8–9 AM):** Visual Pathway Lesions & Field Defects — Dr. Rashmi
-* **29 • 18-Feb-2027 (Thu, 1–2 PM):** Strabismus: Evaluation, D/D & Principles of Management — Dr. Twinkle
-* **30 • 23-Feb-2027 (Tue, 8–9 AM):** Ocular Trauma: Stabilization, Initial Management & Referral Criteria — Dr. Anuja
+* **13 • 17-Dec-2026 (Thu, 1–2 PM):** Non-infective Keratitis — Dr. Twinkle
+* **14 • 22-Dec-2026 (Tue, 8–9 AM):** Corneal Blindness — Dr. Salma
+* **15 • 24-Dec-2026 (Thu, 1–2 PM):** Keratoplasty — Dr. Sanoja
+* **16 • 29-Dec-2026 (Tue, 8–9 AM):** Eye donation, Eye banking — Dr. Rashmi
+* **17 • 31-Dec-2026 (Thu, 1–2 PM):** Uveitis- anterior, intermediate, posterior — Dr. Shraddha
+* **18 • 05-Jan-2027 (Tue, 8–9 AM):** Uveitis- acute/chronic, granulomatous/Non-granulomatous, specific types — Dr. Shraddha
+* **19 • 07-Jan-2027 (Thu, 1–2 PM):** Aqueous humour dynamics, IOP, Angle assessment — Dr. Darshana ma'am / Dr. Sanoja
+* **20 • 12-Jan-2027 (Tue, 8–9 AM):** POAG, visual fields — Dr. Anujja
+* **21 • 14-Jan-2027 (Thu, 1–2 PM):** PACG — Dr. Sanoja
+* **22 • 19-Jan-2027 (Tue, 8–9 AM):** Secondary Glaucoma, Congenital Glaucoma — Dr. Rashmi
+* **23 • 28-Jan-2027 (Thu, 1–2 PM):** Cataract- aetio-pathogenesis, stages of maturation and complications — Dr. Salma
+* **24 • 02-Feb-2027 (Tue, 8–9 AM):** Cataract surgery — Dr. Salma
+* **25 • 04-Feb-2027 (Thu, 1–2 PM):** Vascular diseases of retina — Dr. Shraddha
+* **26 • 09-Feb-2027 (Tue, 8–9 AM):** Fundus examination techniques & RD — Dr. Shraddha
+* **27 • 11-Feb-2027 (Thu, 1–2 PM):** Optic nerve diseases — Dr. Nayana ma'am / Dr. Shraddha
+* **28 • 16-Feb-2027 (Tue, 8–9 AM):** Visual pathway lesions — Dr. Anujja
+* **29 • 18-Feb-2027 (Thu, 1–2 PM):** Strabismus — Dr. Nayana ma'am / Dr. Salma
+* **30 • 23-Feb-2027 (Tue, 8–9 AM):** Stabilization, initial management and indication for referral in a patient with ocular injury — Dr. Anujja
 
 ### Phase 2: Self-Directed Learning (SDL) Matrix (10 Sessions)
 
@@ -1077,7 +1077,7 @@
 * **Lecture 05 • 25-Nov-2026 (Wed, 2–3 PM)**
   - Topic: Prolonged Pregnancy and Post-term Delivery (OG 13.2)
   - Faculty: Dr. Pallavi
-* **Lecture 06 • 01-Dec-2026 (Tue, 1–2 PM — Swapped with PSM)**
+* **Lecture 06 • 01-Dec-2026 (Tue, 1–2 PM)** *(Not conducted on 01-Dec-2026)*
   - Topic: Antepartum Haemorrhage: Placenta Praevia (OG 10.1)
   - Faculty: Dr. Vandana
 * **Lecture 07 • 02-Dec-2026 (Wed, 2–3 PM)**
