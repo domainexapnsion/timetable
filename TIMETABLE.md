@@ -198,8 +198,9 @@
 ## 📅 Daily Timetable — 04-Dec-2026 (Friday)
 * **09:00 AM – 10:00 AM:** FMT (SGL) — Regional Injuries: Describe and discuss regional injuries to head (Scalp wounds, fracture skull, intracranial haemorrhages, coup and contrecoup injuries), neck, chest, abdomen, limbs, genital organs, spinal cord and skeleton (Faculty: Dr. Digvijay Jadhav | Venue: Room 402/502)
 * **10:00 AM – 01:00 PM:** Clinical Posting — Community Medicine Clerkship-2 (Batch B, Venue: 506/IDSP Hall): Introduction to Public Health Administration & Mumbai Public Health System (10–11 AM, SGT 13, SGT 14); Public Health visit to MOH (11 AM–1 PM, SGT 15/DOAP, SGT 16/DOAP, SGT 17/DOAP) — UG Teaching Team
+* **01:00 PM – 02:00 PM:** Community Medicine Lecture — HOD Ma'am (Venue: Room 302)
 * **02:00 PM – 03:00 PM:** General Surgery (SGD/SDL) — Burns (Faculty: Lect. Of Dr. RGP Unit | Venue: Room 402)
-* **03:00 PM – 04:00 PM:** Community Medicine Lecture — National Mental Health Programme [CM 15.1] (Faculty: Dr. Rujuta Hadaye / Dr. Subhasri Subhadarsini | Venue: Room 402)
+* **03:00 PM – 04:00 PM:** Community Medicine Lecture — National Mental Health Programme [CM 15.1] *(Rescheduled to 01:00 PM – 02:00 PM)*
 
 ---
 
@@ -210,10 +211,10 @@
 
 ---
 
-## 📅 Daily Timetable — 02-Dec-2026 (Wednesday)
-* **09:00 AM – 10:00 AM:** General Surgery Lecture — Informed Consent in Surgery (Faculty: Dr. Asma Khalife | Venue: Room 502)
+## 📅 Daily Timetable — 02-Dec-2026 (Wednesday) ✅ Updated (CR Mitesh TNMC)
+* **09:00 AM – 10:00 AM:** FMT Lecture — Firearm injuries - II: Wound ballistics, blast injuries, preservation & dispatch of trace evidences, confirmation tests (Faculty: Dr. Vaibhav Sharma | Venue: Room 502) *(Swapped from 01:00 PM – 02:00 PM)*
 * **10:00 AM – 01:00 PM:** Clinical Posting — Community Medicine Clerkship-2 (Batch B, Venue: 506/IDSP Hall): Case Presentation 1 ANC (10–11 AM, SGT 7/DOAP); Case Presentation 2 PNC (11 AM–12 PM, SGT 8/DOAP); Discussion on ANC/PNC (12–1 PM, SGT 9) — Dr. Rashmi Sawant
-* **01:00 PM – 02:00 PM:** FMT Lecture — Firearm injuries - II: Wound ballistics, blast injuries, preservation & dispatch of trace evidences, confirmation tests (Faculty: Dr. Vaibhav Sharma | Venue: Room 402/502)
+* **01:00 PM – 02:00 PM:** General Surgery Lecture — Informed Consent in Surgery (Faculty: Dr. Asma Khalife | Venue: Room 502) *(Swapped from 09:00 AM – 10:00 AM)*
 * **02:00 PM – 03:00 PM:** Obstetrics & Gynaecology (OBGY) Lecture — Rh-Negative Pregnancy & Isoimmunization (OG 12.1) (Faculty: Dr. Aishwarya | Venue: Room 502)
 * **03:00 PM – 04:00 PM:** Medicine Lecture (SDL 2) — Cholelithiasis & Cholecystitis (Faculty: Dr. Prakruti | Venue: Room 502/302)
 
