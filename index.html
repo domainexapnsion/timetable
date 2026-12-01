@@ -302,7 +302,7 @@ const T1=[['2026-10-26','2026-11-29'],['2026-11-30','2026-12-27'],['2026-12-28',
 const T2=[['2027-03-05','2027-03-25'],['2027-03-26','2027-04-15'],['2027-04-16','2027-05-06'],['2027-05-07','2027-06-03']];
 const T3=[['2027-06-04','2027-06-10'],['2027-06-11','2027-06-17']];
 const RG=[[1,37],[38,75],[76,111],[112,155]];
-const BR=[['2026-11-07','2026-11-13','Diwali break'],['2026-11-24','2026-11-24','Guru Nanak Jayanti'],['2027-02-22','2027-03-04','Term exam break'],['2027-05-24','2027-05-30','Summer vacation']];
+const BR=[['2026-11-07','2026-11-13','Diwali break'],['2026-11-24','2026-11-24','Guru Nanak Jayanti'],['2026-12-25','2026-12-25','Christmas (Holiday)'],['2027-02-22','2027-03-04','Term exam break'],['2027-05-24','2027-05-30','Summer vacation']];
 const Q=[["You can't connect the dots looking forward; you can only connect them looking backwards.", "Steve Jobs"], ["Where the mind is without fear and the head is held high.", "Rabindranath Tagore"], ["The important thing is not to stop questioning.", "Albert Einstein"], ["The best way out is always through.", "Robert Frost"], ["The universe is change; our life is what our thoughts make it.", "Marcus Aurelius"], ["Dream, dream, dream. Dreams transform into thoughts and thoughts result in action.", "A.P.J. Abdul Kalam"], ["The first principle is that you must not fool yourself—and you are the easiest person to fool.", "Richard Feynman"], ["Your time is limited, so don't waste it living someone else's life.", "Steve Jobs"], ["The unexamined life is not worth living.", "Socrates"], ["A man who dares to waste one hour of time has not discovered the value of life.", "Charles Darwin"], ["It is no measure of health to be well adjusted to a profoundly sick society.", "J. Krishnamurti"], ["Absorb what is useful, discard what is useless, and add what is specifically your own.", "Bruce Lee"], ["He who has a why to live can bear almost any how.", "Friedrich Nietzsche"], ["Arise, awake, and stop not till the goal is reached.", "Swami Vivekananda"], ["The secret of getting ahead is getting started.", "Mark Twain"], ["An investment in knowledge pays the best interest.", "Benjamin Franklin"], ["Talent hits a target no one else can hit; genius hits a target no one else can see.", "Arthur Schopenhauer"], ["To be yourself in a world that is constantly trying to make you something else is the greatest accomplishment.", "Ralph Waldo Emerson"], ["When we are no longer able to change a situation, we are challenged to change ourselves.", "Viktor Frankl"], ["Cultivation of mind should be the ultimate aim of human existence.", "Dr. B.R. Ambedkar"], ["Life isn't about finding yourself. Life is about creating yourself.", "George Bernard Shaw"], ["Who looks outside, dreams; who looks inside, awakes.", "Carl Jung"], ["The credit belongs to the man who is actually in the arena.", "Theodore Roosevelt"], ["His mathematical notebooks offer a better window into his thinking than the many unverified motivational quotes attributed to him.", "Srinivasa Ramanujan"], ["Nothing will work unless you do.", "Maya Angelou"], ["It's not what happens to you, but how you react to it that matters.", "Epictetus"], ["There are no facts, only interpretations.", "Friedrich Nietzsche"], ["Nothing in life is to be feared, it is only to be understood.", "Marie Curie"], ["Nothing great was ever achieved without enthusiasm.", "Ralph Waldo Emerson"], ["Stay hungry. Stay foolish.", "Steve Jobs"]];
 const $=id=>document.getElementById(id);
 let batch=null,roll=null,last='',selectedDate=new Date();
@@ -428,7 +428,7 @@ const CM_SCHEDULE={
  '2026-11-23':{tm:'3–4 pm',t:'Health Care Delivery System & PHC',f:'Dr. Pranita Dharmadhikari'},
  '2026-11-27':{tm:'3–4 pm',t:'Air/Water Pollution & NPCB',f:'Dr. Komal Dhumal'},
  '2026-11-30':{tm:'3–4 pm',t:'Noise & Radiation Pollution',f:'Dr. Roshni Remold'},
- '2026-12-01':{tm:'1–2 pm',t:'National Tuberculosis Elimination Programme (NTEP)',f:'Dr. Subhankar Padhi'},
+ '2026-12-01':{tm:'9–10 am',t:'National Tuberculosis Elimination Programme (NTEP)',f:'Dr. Subhankar Padhi'},
  '2026-12-04':{tm:'3–4 pm',t:'National Mental Health Programme',f:'Dr. Rujuta Hadaye / Dr. Subhasri Subhadarsini'},
  '2026-12-07':{tm:'3–4 pm',t:'IMNCI',f:'Dr. Nikhil Honale'},
  '2026-12-08':{tm:'1–2 pm',t:'Universal Immunization Programme',f:'Dr. Subhana Siyad'},
@@ -557,7 +557,7 @@ const OBGY_SCHEDULE={
  '2026-11-17':{tm:'9–10 am',t:'Preterm Labour and Pre-labour Rupture of Membranes (PROM) (OG 12.2)',f:'Dr. Sonal',v:'Venue 402'},
  '2026-11-18':{tm:'2–3 pm',t:'Disorders of Amniotic Fluid: Polyhydramnios & Oligohydramnios (OG 13.2)',f:'Dr. Seema',v:'Venue 502'},
  '2026-11-25':{tm:'2–3 pm',t:'Prolonged Pregnancy and Post-term Delivery (OG 13.2)',f:'Dr. Pallavi',v:'Venue 502'},
- '2026-12-01':{tm:'9–10 am',t:'Antepartum Haemorrhage: Placenta Praevia (OG 10.1)',f:'Dr. Vandana',v:'Venue 402'},
+ '2026-12-01':{tm:'1–2 pm',t:'Antepartum Haemorrhage: Placenta Praevia (OG 10.1)',f:'Dr. Vandana',v:'Venue 402'},
  '2026-12-02':{tm:'2–3 pm',t:'Rh-Negative Pregnancy & Isoimmunization (OG 12.1)',f:'Dr. Aishwarya',v:'Venue 502'},
  '2026-12-08':{tm:'9–10 am',t:'Antepartum Haemorrhage: Abruptio Placentae & Vasa Praevia (OG 10.1)',f:'Dr. Vandana',v:'Venue 402'},
  '2026-12-09':{tm:'2–3 pm',t:'Intrauterine Fetal Death (IUFD) (OG 16.3)',f:'Dr. Medha',v:'Venue 502'},
@@ -751,40 +751,55 @@ const N={
   ],
   '2026-11-30':[
    [1,155,'9–10 am','Medicine: Investigations & Treatment of GI Bleed & Acid Peptic Disease – Dr. Swapnil (Venue 502)',0],
-   [1,155,'10 am–1 pm','Community Medicine Posting',0],
+   [1,37,'10 am–1 pm','Community Medicine Posting',0],
+   [38,75,'10 am–1 pm','Community Medicine Clerkship-2: Orientation to clerkship (SGT 1); Orientation to case history taking (SGT 2); Orientation to case Sociodemographic characteristics & Clinical Examination (SGT 3) – Dr. Rashmi Sawant / Dr. Roshni Remold (Venue 506/IDSP Hall)',0],
+   [76,155,'10 am–1 pm','Community Medicine Posting',0],
    [1,155,'1–2 pm','General Surgery (SGD/SDL): Blood transfusions – Dr. JSP Unit (Venue 502)',0],
    [1,155,'2–3 pm','FMT: Firearm Injuries - I: Types of Firearms (Smooth Bore & Rifled), Ammunition, Cartridges, Projectiles – Dr. Vaibhav Sharma (Venue 402/502)',0],
    [1,155,'3–4 pm','Community Medicine: Noise Pollution and Radiation Pollution [CM 3.1, CM 8.3] – Dr. Roshni Remold (Venue 402/502)',0]
   ],
   '2026-12-01':[
    [1,155,'8–9 am','Ophthalmology: Infective Conjunctivitis – Dr. Shraddha (Venue 402)',0],
-   [1,155,'9–10 am','OBGY: Normal Puerperium & Lactation (Venue 502)',0],
-   [1,155,'10 am–1 pm','Community Medicine Posting',0],
-   [1,155,'1–2 pm','Community Medicine: Primary Health Care & Health Centres (Venue 402)',0],
+   [1,155,'9–10 am','Community Medicine: National Tuberculosis Elimination Programme (NTEP) [CM 8.3] – Dr. Subhankar Padhi (Venue 402)',1],
+   [1,37,'10 am–1 pm','Community Medicine Posting',0],
+   [38,75,'10 am–1 pm','Community Medicine Clerkship-2: Overview to Family Planning and National Programme (SGT 4); Mechanism of action, advantages, disadvantages, and eligibility criteria for all Methods (SGT 5); Demonstration of FP models, Counselling protocols (SGT 6/DOAP) – Dr. Aman Mhaske (Venue 506/IDSP Hall)',0],
+   [76,155,'10 am–1 pm','Community Medicine Posting',0],
+   [1,155,'1–2 pm','OBGY: Antepartum Haemorrhage: Placenta Praevia (OG 10.1) – Dr. Vandana (Venue 402)',1],
    [1,155,'2–3 pm','ENT: Otosclerosis & Stapes Surgery (Venue 402)',0],
    [1,155,'3–4 pm','Paediatrics – Awaiting Schedule / Not Commenced',1]
   ],
   '2026-12-02':[
    [1,155,'9–10 am','General Surgery: Informed Consent in Surgery – Dr. Asma Khalife (Venue 502)',0],
-   [1,155,'10 am–1 pm','Community Medicine Posting',0],
+   [1,37,'10 am–1 pm','Community Medicine Posting',0],
+   [38,75,'10 am–1 pm','Community Medicine Clerkship-2: Case Presentation 1 ANC (SGT 7/DOAP); Case Presentation 2 PNC (SGT 8/DOAP); Discussion on ANC/PNC (SGT 9) – Dr. Rashmi Sawant (Venue 506/IDSP Hall)',0],
+   [76,155,'10 am–1 pm','Community Medicine Posting',0],
    [1,155,'1–2 pm','FMT: Firearm Injuries - II: Wound Ballistics, Range of Fire, Entry & Exit Wounds, Gunshot Residues – Dr. Vaibhav Sharma (Venue 402/502)',0],
    [1,155,'2–3 pm','OBGY: Abnormal Puerperium & Puerperal Sepsis (Venue 502)',0],
    [1,155,'3–4 pm','Medicine (SDL 2): Cholelithiasis & Cholecystitis – Dr. Prakruti (Venue 502)',0]
   ],
   '2026-12-03':[
    [1,155,'9–10 am','ENT: Facial Nerve Anatomy & Bell\'s Palsy (Venue 402)',0],
-   [1,155,'10 am–1 pm','Community Medicine Posting',0],
+   [1,37,'10 am–1 pm','Community Medicine Posting',0],
+   [38,75,'10 am–1 pm','Community Medicine Clerkship-2: Biostats lecture series I: 1. Standard Error of Mean; 2. Standard Error of Proportion (SGT 10, SGT 11, SGT 12) – Dr. Komal Dhumal (Venue 506/IDSP Hall)',0],
+   [76,155,'10 am–1 pm','Community Medicine Posting',0],
    [1,155,'1–2 pm','Ophthalmology: Non-infective Conjunctivitis – Dr. Anujja (Venue 402)',0]
   ],
   '2026-12-04':[
    [1,155,'9–10 am','FMT (SGL): Regional Injuries: Head Injuries, Scalp Wounds, Skull Fractures, Intracranial Haemorrhages, Coup & Contrecoup – Dr. Digvijay Jadhav (Venue 402/502)',0],
-   [1,155,'10 am–1 pm','Community Medicine Posting',0],
+   [1,37,'10 am–1 pm','Community Medicine Posting',0],
+   [38,75,'10 am–1 pm','Community Medicine Clerkship-2: Introduction to Public Health Administration & Mumbai Public Health System (SGT 13, SGT 14); Public Health visit to MOH (SGT 15/DOAP, SGT 16/DOAP, SGT 17/DOAP) – UG Teaching Team (Venue 506/IDSP Hall)',0],
+   [76,155,'10 am–1 pm','Community Medicine Posting',0],
    [1,155,'1–2 pm','General Surgery: Principles of Laparoscopic & Robotic Surgery (Venue 402)',0],
    [1,155,'2–3 pm','Community Medicine: Health Planning & Management in India (Venue 402)',0]
   ],
+  '2026-12-05':[
+   [38,75,'10 am–1 pm','Community Medicine Clerkship-2: Seminar on Disaster Management (SDL 1/SGT 18, SDL 2/SGT 19, SDL 3/SGT 20) – Dr. Roshni Remold (Venue 506/IDSP Hall)',0]
+  ],
   '2026-12-07':[
    [1,155,'9–10 am','Medicine: Liver Disorders: Hyperbilirubinemia, ALD & DILI – Etiology & Pathophysiology – Dr. Aditya (Venue 502)',0],
-   [1,155,'10 am–1 pm','Community Medicine Posting',0],
+   [1,37,'10 am–1 pm','Community Medicine Posting',0],
+   [38,75,'10 am–1 pm','Community Medicine Clerkship-2: Practicals: Bacteriology, Parasitology (DOAP/SGT 21, SGT 22/DOAP); Public health visit to BMW management cell (SGT 23/DOAP, SGT 24/DOAP) – Dr. Subhashri Subhadarssini (Venue 506/IDSP Hall)',0],
+   [76,155,'10 am–1 pm','Community Medicine Posting',0],
    [1,155,'1–2 pm','General Surgery (SGD/SDL): Sepsis & SIRS (Venue 502)',0],
    [1,155,'2–3 pm','FMT: Regional Injuries: Fall from Height, Primary & Secondary Impact, Crush Syndrome, Railway Spine – Dr. Digvijay Jadhav (Venue 402/502)',0],
    [1,155,'3–4 pm','Community Medicine: National Health Mission & Sustainable Development Goals (Venue 402/502)',0]
@@ -792,31 +807,44 @@ const N={
   '2026-12-08':[
    [1,155,'8–9 am','Ophthalmology: Dry Eye – Dr. Sanoja (Venue 402)',0],
    [1,155,'9–10 am','OBGY: Third Trimester Bleeding & Antepartum Haemorrhage (Venue 502)',0],
-   [1,155,'10 am–1 pm','Community Medicine Posting',0],
+   [1,37,'10 am–1 pm','Community Medicine Posting',0],
+   [38,75,'10 am–1 pm','Community Medicine Clerkship-2: Case Presentation AFI (SGT 25/DOAP); Case Presentation Dengue/Malaria (SGT 26/DOAP); Discussion on AFI, Dengue, Malaria (SGT 27/Integrated) – Dr. Pooja Agrawal (Venue 506/IDSP Hall)',0],
+   [76,155,'10 am–1 pm','Community Medicine Posting',0],
    [1,155,'1–2 pm','Community Medicine (Venue 402)',0],
    [1,155,'2–3 pm','ENT: Menieres Disease & Peripheral Vertigo (Venue 402)',0]
   ],
   '2026-12-09':[
    [1,155,'9–10 am','General Surgery: Surgical Approaches, Incisions, and Instruments – Dr. Asma Khalife (Venue 502)',0],
-   [1,155,'10 am–1 pm','Community Medicine Posting',0],
+   [1,37,'10 am–1 pm','Community Medicine Posting',0],
+   [38,75,'10 am–1 pm','Community Medicine Clerkship-2: Family Adoption Program Visit 1,2,3; Follow-up visit to Family 1,2,3; IEC session on AFI, vector-borne diseases, and control measures (AETCOM/DOAP & SGT 28, SGT 29, SGT 30) – UG Teaching Team (Venue 506/IDSP Hall)',0],
+   [76,155,'10 am–1 pm','Community Medicine Posting',0],
    [1,155,'1–2 pm','FMT: Electrical Injury: Burns, Scalds, Lightning, Electrocution and Radiation – Dr. Sharad Gaikwad (Venue 402/502)',0],
    [1,155,'2–3 pm','OBGY: Hypertensive Disorders of Pregnancy (Preeclampsia & Eclampsia) (Venue 502)',0],
    [1,155,'3–4 pm','Medicine: Viral Hepatitis: Epidemiology, Microbiology, Immunology, Clinical Evolution, Management & Vaccination – Dr. Mala Kaneria (Venue 502)',0]
   ],
   '2026-12-10':[
    [1,155,'9–10 am','ENT: Acoustic Neuroma & Cerebellopontine Angle Lesions (Venue 402)',0],
-   [1,155,'10 am–1 pm','Community Medicine Posting',0],
+   [1,37,'10 am–1 pm','Community Medicine Posting',0],
+   [38,75,'10 am–1 pm','Community Medicine Clerkship-2: Biostats lecture series II: 1. Standard Error of Difference Between two Means; 2. Standard Error of Difference between two Proportions (SGT 31, SGT 32, SGT 33) – Dr. Subhana Siyad (Venue 506/IDSP Hall)',0],
+   [76,155,'10 am–1 pm','Community Medicine Posting',0],
    [1,155,'1–2 pm','Ophthalmology: Corneal Ulcer – Dr. Salma (Venue 402)',0]
   ],
   '2026-12-11':[
    [1,155,'9–10 am','FMT (SGL): Thermal Injury: Heat Hyperpyrexia, Heat Stroke, Hypothermia, Frostbite, Trench Foot – Dr. Vaibhav Sharma (Venue 402/502)',0],
-   [1,155,'10 am–1 pm','Community Medicine Posting',0],
+   [1,37,'10 am–1 pm','Community Medicine Posting',0],
+   [38,75,'10 am–1 pm','Community Medicine Clerkship-2: Practicals: Overview to UIP (UIP 1&2) (DOAP & SGT 34, SGT 35); Details of Different Vaccines (SGT 36); Visit to UIP (OPD) (SGT 37/DOAP/Integrated) – Dr. Anjali Salve (Venue 506/IDSP Hall)',0],
+   [76,155,'10 am–1 pm','Community Medicine Posting',0],
    [1,155,'1–2 pm','General Surgery: Wound Healing & Management of Chronic Ulcers (Venue 402)',0],
    [1,155,'2–3 pm','Community Medicine: Environmental Sanitation & Waste Disposal (Venue 402)',0]
   ],
+  '2026-12-12':[
+   [38,75,'10 am–1 pm','Community Medicine Clerkship-2: Visit to UHTC (10 am–12 pm, DOAP/SGT 38, SGT 39); Vital Stats Part 1 (12–1 pm, SGT 40) – UG Teaching Team (Venue 506/IDSP Hall)',0]
+  ],
   '2026-12-14':[
    [1,155,'9–10 am','Medicine: Liver Cirrhosis & Portal Hypertension: Pathophysiology, Management & Liver Transplant Indications – Dr. Girish Rajadhyaksha (Venue 502)',0],
-   [1,155,'10 am–1 pm','Community Medicine Posting',0],
+   [1,37,'10 am–1 pm','Community Medicine Posting',0],
+   [38,75,'10 am–1 pm','Community Medicine Clerkship-2: Vital Stats Part 2 (10–11 am, SGT 41); National Immunization Schedule & AEFI (11 am–1 pm, SGT 42/DOAP, SGT 43/DOAP) – Dr. Aman Mhaske (Venue 506/IDSP Hall)',0],
+   [76,155,'10 am–1 pm','Community Medicine Posting',0],
    [1,155,'1–2 pm','General Surgery (SGD/SDL): Surgical Nutrition & TPN (Venue 502)',0],
    [1,155,'2–3 pm','FMT: Examination and Certificate of Injury – Dr. Sharad Gaikwad (Venue 402/502)',0],
    [1,155,'3–4 pm','Community Medicine: Occupational Health & Industrial Hazards (Venue 402/502)',0]
@@ -824,31 +852,44 @@ const N={
   '2026-12-15':[
    [1,155,'8–9 am','Ophthalmology: Infective Keratitis – Dr. Twinkle (Venue 402)',0],
    [1,155,'9–10 am','OBGY: Medical Disorders in Pregnancy (Anemia, Diabetes, Heart Disease) (Venue 502)',0],
-   [1,155,'10 am–1 pm','Community Medicine Posting',0],
+   [1,37,'10 am–1 pm','Community Medicine Posting',0],
+   [38,75,'10 am–1 pm','Community Medicine Clerkship-2: Case Presentation Under five AGE; Case Presentation Under five Fever with rash; Discussion on under five; Seminar on Communication Skills (AETCOM/DOAP & SGT 44, SGT 45, SGT 46, SGT 47) – Dr. Pranita Dharmadhikari (Venue 506/IDSP Hall)',0],
+   [76,155,'10 am–1 pm','Community Medicine Posting',0],
    [1,155,'1–2 pm','Community Medicine (Venue 402)',0],
    [1,155,'2–3 pm','ENT: Rhinosinusitis & Functional Endoscopic Sinus Surgery (Venue 402)',0]
   ],
   '2026-12-16':[
    [1,155,'9–10 am','General Surgery: Knots, Sutures, and Needles – Dr. Maaz (Venue 502)',0],
-   [1,155,'10 am–1 pm','Community Medicine Posting',0],
+   [1,37,'10 am–1 pm','Community Medicine Posting',0],
+   [38,75,'10 am–1 pm','Community Medicine Clerkship-2: Family Adoption Program Visit 4,5,6 (SGT 48/DOAP, SGT 49/DOAP); Follow-up visit to Family 1,2,3 & IEC session on AFI, vector-borne diseases, and control measures (SDL 4/SGT 50/Integrated) – UG Teaching Team (Venue 506/IDSP Hall)',0],
+   [76,155,'10 am–1 pm','Community Medicine Posting',0],
    [1,155,'1–2 pm','FMT: Mechanical Asphyxia - I: Hanging and Strangulation, Causes of Death, Ligature Examination & Dispatch – Dr. Digvijay Jadhav (Venue 402/502)',0],
    [1,155,'2–3 pm','OBGY: Multiple Gestation (Twin Pregnancy) & Management (Venue 502)',0],
    [1,155,'3–4 pm','Medicine: Diagnostic Approach in Liver Disease: CBC, LFT, Ascitic Fluid, Hepatitis Serology, USG, MRCP, ERCP – Dr. Souhaan (Venue 502)',0]
   ],
   '2026-12-17':[
    [1,155,'9–10 am','ENT: Deviated Nasal Septum & Septoplasty / SMR (Venue 402)',0],
-   [1,155,'10 am–1 pm','Community Medicine Posting',0],
+   [1,37,'10 am–1 pm','Community Medicine Posting',0],
+   [38,75,'10 am–1 pm','Community Medicine Clerkship-2: Orientation to NTEP (10–11 am, SGT 50/DOAP); Public Health visit to DOTS centre (11 am–1 pm, SGT 51/DOAP, SGT 52/DOAP, SGT 53/DOAP) – UG Teaching Resident (Venue 506/IDSP Hall)',0],
+   [76,155,'10 am–1 pm','Community Medicine Posting',0],
    [1,155,'1–2 pm','Ophthalmology: Non-infective Keratitis – Dr. Twinkle (Venue 402)',0]
   ],
   '2026-12-18':[
    [1,155,'9–10 am','FMT (SGL): Mechanical Asphyxia - II: Traumatic Asphyxia, Suffocation, Sexual Asphyxia – Dr. Digvijay Jadhav (Venue 402/502)',0],
-   [1,155,'10 am–1 pm','Community Medicine Posting',0],
+   [1,37,'10 am–1 pm','Community Medicine Posting',0],
+   [38,75,'10 am–1 pm','Community Medicine Clerkship-2: Biostats lecture series III: 1. Paired "t" Test; 2. Unpaired "t" Test; 3. X² Test (SGT 54, SGT 55, SGT 56) – Dr. Erum Naaz (Venue 506/IDSP Hall)',0],
+   [76,155,'10 am–1 pm','Community Medicine Posting',0],
    [1,155,'1–2 pm','General Surgery: Blood & Blood Component Transfusion in Surgery (Venue 402)',0],
    [1,155,'2–3 pm','Community Medicine: Demography & Family Planning Methods (Venue 402)',0]
   ],
+  '2026-12-19':[
+   [38,75,'10 am–1 pm','Community Medicine Clerkship-2: Case presentation HTN (SGT 57/DOAP); Case presentation DM (SGT 58/DOAP); Discussion on NCD & Seminar on Organ Donation (SGT 59/SDL 5/Integrated) – UG Teaching Resident (Venue 506/IDSP Hall)',0]
+  ],
   '2026-12-21':[
    [1,155,'9–10 am','Medicine: Autoimmune Disease: Pathophysiology & Genetic Basis – Dr. Amey (Venue 502)',0],
-   [1,155,'10 am–1 pm','Community Medicine Posting',0],
+   [1,37,'10 am–1 pm','Community Medicine Posting',0],
+   [38,75,'10 am–1 pm','Community Medicine Clerkship-2: Family Adoption Program Visit 7,8,9; Follow-up visit to Family 1,2,3; Multidisciplinary health camp (AETCOM/DOAP & SGT 60, SGT 61, SGT 62) – UG Teaching Team (Venue 506/IDSP Hall)',0],
+   [76,155,'10 am–1 pm','Community Medicine Posting',0],
    [1,155,'1–2 pm','General Surgery (SGD/SDL): Surgical Infections & Antibiotic Prophylaxis (Venue 502)',0],
    [1,155,'2–3 pm','FMT: Drowning: Types, Pathophysiology, Clinical Features, Postmortem Findings, Diatom Test, Gettler Test – Dr. Vaibhav Sharma (Venue 402/502)',0],
    [1,155,'3–4 pm','Community Medicine: Maternal & Child Health Indicators (Venue 402/502)',0]
@@ -856,21 +897,30 @@ const N={
   '2026-12-22':[
    [1,155,'8–9 am','Ophthalmology: Corneal Blindness – Dr. Salma (Venue 402)',0],
    [1,155,'9–10 am','OBGY: Malpresentations & Malpositions (Breech, Face, Brow, Transverse) (Venue 502)',0],
-   [1,155,'10 am–1 pm','Community Medicine Posting',0],
+   [1,37,'10 am–1 pm','Community Medicine Posting',0],
+   [38,75,'10 am–1 pm','Community Medicine Clerkship-2: Biostats lecture series IV: 1. Correlation and Regression; 2. Common Statistical Fallacies (SGT 63, SGT 64, SGT 65) – Dr. Nikhil Honale (Venue 506/IDSP Hall)',0],
+   [76,155,'10 am–1 pm','Community Medicine Posting',0],
    [1,155,'1–2 pm','Community Medicine (Venue 402)',0],
    [1,155,'2–3 pm','ENT: Epistaxis & Management of Vascular Tumours of Nose (Venue 402)',0]
   ],
   '2026-12-23':[
    [1,155,'9–10 am','General Surgery: Shock – Assessment & Organ Failure Scores (Venue 502)',0],
-   [1,155,'10 am–1 pm','Community Medicine Posting',0],
+   [1,37,'10 am–1 pm','Community Medicine Posting',0],
+   [38,75,'10 am–1 pm','Community Medicine Clerkship-2: Visit to EIRC (Early Intervention and Rehabilitation Center for Children) (SGT 66/DOAP, SGT 67/DOAP, SGT 68/DOAP) – UG Teaching Team (Venue 506/IDSP Hall)',0],
+   [76,155,'10 am–1 pm','Community Medicine Posting',0],
    [1,155,'1–2 pm','FMT: Examination of Weapons – Dr. Chetna Verma (Venue 402/502)',0],
    [1,155,'2–3 pm','OBGY: Obstructed Labour & Rupture Uterus (Venue 502)',0],
    [1,155,'3–4 pm','Medicine: Arthritis: Pathophysiology, Diagnostic Approach & Management – Dr. Chaitanya (Venue 502)',0]
   ],
   '2026-12-24':[
    [1,155,'9–10 am','ENT: Stridor & Management of Airway Obstruction (Venue 402)',0],
-   [1,155,'10 am–1 pm','Clinical Posting: Community Medicine / ⚠️ Microbiology Supplementary Exam',1],
+   [1,37,'10 am–1 pm','Clinical Posting: Community Medicine / ⚠️ Microbiology Supplementary Exam',1],
+   [38,75,'10 am–1 pm','Community Medicine Clerkship-2: FAP Seminar Presentation – Dr. Khushi Agroya (Venue 506/IDSP Hall) | ⚠️ Microbiology Supplementary Exam',1],
+   [76,155,'10 am–1 pm','Clinical Posting: Community Medicine / ⚠️ Microbiology Supplementary Exam',1],
    [1,155,'1–2 pm','Ophthalmology: Keratoplasty – Dr. Sanoja (Venue 402)',0]
+  ],
+  '2026-12-26':[
+   [38,75,'10 am–1 pm','Community Medicine Clerkship-2: FAP log book & Journal Correction; Term end exam (100 marks: Spots, Biostatistics, Case, Viva, Log book & Journal — 20 Marks each) – UG Teaching Team (Venue 506/IDSP Hall)',0]
   ],
   '2026-12-28':[
    [1,155,'9–10 am','Medicine: Systemic Manifestations of Connective Tissue Diseases – Dr. Ajay (Venue 502)',0],

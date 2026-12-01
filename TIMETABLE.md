@@ -197,7 +197,7 @@
 
 ## 📅 Daily Timetable — 04-Dec-2026 (Friday)
 * **09:00 AM – 10:00 AM:** FMT (SGL Practical / Tutorial) — Regional Injuries: Head injuries, scalp wounds, skull fractures, intracranial haemorrhages, coup & contrecoup injuries (Faculty: Dr. Digvijay Jadhav | Venue: Room 402/502)
-* **10:00 AM – 01:00 PM:** Clinical Posting — Community Medicine
+* **10:00 AM – 01:00 PM:** Clinical Posting — Community Medicine Clerkship-2 (Batch B, Venue: 506/IDSP Hall): Introduction to Public Health Administration & Mumbai Public Health System (SGT 13, SGT 14); Public Health visit to MOH (SGT 15/DOAP, SGT 16/DOAP, SGT 17/DOAP) — UG Teaching Team
 * **01:00 PM – 02:00 PM:** General Surgery Lecture — Principles of Laparoscopic & Robotic Surgery (Venue: Room 402)
 * **02:00 PM – 03:00 PM:** Community Medicine Lecture — Health Planning & Management in India (Venue: Room 402)
 
@@ -205,25 +205,25 @@
 
 ## 📅 Daily Timetable — 03-Dec-2026 (Thursday)
 * **09:00 AM – 10:00 AM:** ENT Lecture — Facial Nerve Anatomy & Bell's Palsy (Venue: Room 402)
-* **10:00 AM – 01:00 PM:** Clinical Posting — Community Medicine
+* **10:00 AM – 01:00 PM:** Clinical Posting — Community Medicine Clerkship-2 (Batch B, Venue: 506/IDSP Hall): Biostats lecture series I: 1. Standard Error of Mean; 2. Standard Error of Proportion (SGT 10, SGT 11, SGT 12) — Dr. Komal Dhumal
 * **01:00 PM – 02:00 PM:** Ophthalmology Lecture — Non-infective Conjunctivitis (Faculty: Dr. Anujja | Venue: Room 402)
 
 ---
 
 ## 📅 Daily Timetable — 02-Dec-2026 (Wednesday)
 * **09:00 AM – 10:00 AM:** General Surgery Lecture — Informed Consent in Surgery (Faculty: Dr. Asma Khalife | Venue: Room 502)
-* **10:00 AM – 01:00 PM:** Clinical Posting — Community Medicine
+* **10:00 AM – 01:00 PM:** Clinical Posting — Community Medicine Clerkship-2 (Batch B, Venue: 506/IDSP Hall): Case Presentation 1 ANC (10–11 AM, SGT 7/DOAP); Case Presentation 2 PNC (11 AM–12 PM, SGT 8/DOAP); Discussion on ANC/PNC (12–1 PM, SGT 9) — Dr. Rashmi Sawant
 * **01:00 PM – 02:00 PM:** FMT Lecture — Firearm injuries - II: Wound ballistics, Range of fire, Entry & Exit wounds, Gunshot residues (Faculty: Dr. Vaibhav Sharma | Venue: Room 402/502)
 * **02:00 PM – 03:00 PM:** Obstetrics & Gynaecology (OBGY) Lecture — Abnormal Puerperium & Puerperal Sepsis (Venue: Room 502)
 * **03:00 PM – 04:00 PM:** Medicine Lecture (SDL 2) — Cholelithiasis & Cholecystitis (Faculty: Dr. Prakruti | Venue: Room 502)
 
 ---
 
-## 📅 Daily Timetable — 01-Dec-2026 (Tuesday)
+## 📅 Daily Timetable — 01-Dec-2026 (Tuesday) ✅ Swapped (9–10 AM PSM ↔ 1–2 PM OBGY)
 * **08:00 AM – 09:00 AM:** Ophthalmology Lecture — Infective Conjunctivitis (Faculty: Dr. Shraddha | Venue: Room 402)
-* **09:00 AM – 10:00 AM:** Obstetrics & Gynaecology (OBGY) Lecture — Normal Puerperium & Lactation (Venue: Room 502)
-* **10:00 AM – 01:00 PM:** Clinical Posting — Community Medicine
-* **01:00 PM – 02:00 PM:** Community Medicine Lecture — Primary Health Care & Health Centres (Venue: Room 402)
+* **09:00 AM – 10:00 AM:** Community Medicine Lecture — National Tuberculosis Elimination Programme (NTEP) [CM 8.3] (Faculty: Dr. Subhankar Padhi | Venue: Room 402) *(Swapped from 01:00 PM – 02:00 PM with OBGY)*
+* **10:00 AM – 01:00 PM:** Clinical Posting — Community Medicine Clerkship-2 (Batch B, Venue: 506/IDSP Hall): Overview to Family Planning and National Programme (SGT 4); Mechanism of action, advantages, disadvantages, and eligibility criteria for all Methods (SGT 5); Demonstration of FP models, Counselling protocols (SGT 6/DOAP) — Dr. Aman Mhaske
+* **01:00 PM – 02:00 PM:** Obstetrics & Gynaecology (OBGY) Lecture — Antepartum Haemorrhage: Placenta Praevia (OG 10.1) (Faculty: Dr. Vandana | Venue: Room 402) *(Swapped from 09:00 AM – 10:00 AM with Community Medicine)*
 * **02:00 PM – 03:00 PM:** ENT Lecture — Otosclerosis & Stapes Surgery (Venue: Room 402)
 * **03:00 PM – 04:00 PM:** Paediatrics — Awaiting Schedule / Not Commenced ⚠️
 
@@ -231,7 +231,7 @@
 
 ## 📅 Daily Timetable — 30-Nov-2026 (Monday) 🩺 Block 2 Posting Begins
 * **09:00 AM – 10:00 AM:** Medicine Lecture — Investigations & treatment of GI bleed & Acid Peptic disease (Faculty: Dr. Swapnil | Venue: Room 502)
-* **10:00 AM – 01:00 PM:** Community Medicine Posting
+* **10:00 AM – 01:00 PM:** Community Medicine Clerkship-2 (Batch B, Venue: 506/IDSP Hall): Orientation to clerkship (10–11 AM, SGT 1); Orientation to case history taking (11 AM–12 PM, SGT 2); Orientation to case Sociodemographic characteristics & Orientation to Clinical Examination (12–1 PM, SGT 3) — Dr. Rashmi Sawant / Dr. Roshni Remold
 * **01:00 PM – 02:00 PM:** General Surgery (SGD/SDL) — Blood transfusions (Faculty: Lect. Of Dr. JSP Unit | Venue: Room 502)
 * **02:00 PM – 03:00 PM:** FMT Lecture — Firearm injuries - I: Types of firearms (Smooth bore & Rifled), Ammunition, Cartridges, Projectiles (Faculty: Dr. Vaibhav Sharma | Venue: Room 402/502)
 * **03:00 PM – 04:00 PM:** Community Medicine Lecture — Noise Pollution and Radiation Pollution [CM 3.1, CM 8.3] (Faculty: Dr. Roshni Remold | Venue: Room 402/502)
@@ -683,7 +683,7 @@
   - Method: LGT-15
   - Faculty: Dr. Roshni Remold
 
-* **Lecture 13 • 01-Dec-2026 (Tue)**
+* **Lecture 13 • 01-Dec-2026 (Tue, 9–10 AM — Swapped with OBGY)**
   - Competency: CM 8.3
   - Topic: National Tuberculosis Elimination Programme (NTEP)
   - Method: LGT-16
@@ -757,6 +757,53 @@
 * **30-Oct-2026 (Friday)**
   - 10:00 AM – 11:00 AM: Introduction to Public Health Administration and Mumbai Public Health System (SGT 13, SGT 14 — Dr. Subhana Siyad)
   - 11:00 AM – 01:00 PM: Public Health Visit to MOH (SGT 15 / DOAP, SGT 16 / DOAP, SGT 17 / DOAP — Dr. Subhana Siyad)
+
+---
+
+## 🩺 Department of Community Medicine — Clinical Clerkship-2 (Batch B)
+* **Scope:** Batch B (Roll No. 38 to 75 — Chief's Batch)
+* **Period:** 30-Nov-2026 to 27-Dec-2026 (4 Weeks, Saturday included)
+* **Timing:** 10:00 AM to 01:00 PM
+* **Venue:** 506/IDSP Hall
+* **Source:** `Tentative III MBBS Batch B final.pdf` (Dr. Armaity Dehmubed, Teaching Incharge)
+
+### Week 1 (30-Nov-2026 to 05-Dec-2026)
+* **30-Nov-2026 (Mon):** 10–11 AM Orientation to clerkship (SGT 1); 11 AM–12 PM Orientation to case history taking (SGT 2); 12–1 PM Orientation to case Sociodemographic characteristics & Clinical Examination (SGT 3) — *Dr. Rashmi Sawant / Dr. Roshni Remold*
+* **01-Dec-2026 (Tue):** 10–11 AM Overview to Family Planning and National Programme (SGT 4); 11 AM–12 PM Mechanism of action, advantages, disadvantages, and eligibility criteria for all Methods (SGT 5); 12–1 PM Demonstration of FP models, Counselling protocols (SGT 6/DOAP) — *Dr. Aman Mhaske*
+* **02-Dec-2026 (Wed):** 10–11 AM Case Presentation 1 ANC (SGT 7/DOAP); 11 AM–12 PM Case Presentation 2 PNC (SGT 8/DOAP); 12–1 PM Discussion on ANC/PNC (SGT 9) — *Dr. Rashmi Sawant*
+* **03-Dec-2026 (Thu):** 10 AM–1 PM Biostats lecture series I: 1. Standard Error of Mean; 2. Standard Error of Proportion (SGT 10, SGT 11, SGT 12) — *Dr. Komal Dhumal*
+* **04-Dec-2026 (Fri):** 10–11 AM Introduction to Public Health Administration & Mumbai Public Health System (SGT 13, SGT 14); 11 AM–1 PM Public Health visit to MOH (SGT 15/DOAP, SGT 16/DOAP, SGT 17/DOAP) — *UG Teaching Team*
+* **05-Dec-2026 (Sat):** 10 AM–1 PM Seminar on Disaster Management (SDL 1/SGT 18, SDL 2/SGT 19, SDL 3/SGT 20) — *Dr. Roshni Remold*
+
+### Week 2 (07-Dec-2026 to 12-Dec-2026)
+* **07-Dec-2026 (Mon):** 10–11 AM Practicals: Bacteriology, Parasitology (DOAP/SGT 21, SGT 22/DOAP); 11 AM–1 PM Public health visit to BMW management cell (SGT 23/DOAP, SGT 24/DOAP) — *Dr. Subhashri Subhadarssini*
+* **08-Dec-2026 (Tue):** 10–11 AM Case Presentation AFI (SGT 25/DOAP); 11 AM–12 PM Case Presentation Dengue/Malaria (SGT 26/DOAP); 12–1 PM Discussion on AFI, Dengue, Malaria (SGT 27/Integrated) — *Dr. Pooja Agrawal*
+* **09-Dec-2026 (Wed):** 10 AM–1 PM Family Adoption Program Visit 1,2,3; Follow-up visit to Family 1,2,3; IEC session on AFI, vector-borne diseases, and control measures (AETCOM/DOAP & SGT 28, SGT 29, SGT 30) — *UG Teaching Team*
+* **10-Dec-2026 (Thu):** 10 AM–1 PM Biostats lecture series II: 1. Standard Error of Difference Between two Means; 2. Standard Error of Difference between two Proportions (SGT 31, SGT 32, SGT 33) — *Dr. Subhana Siyad*
+* **11-Dec-2026 (Fri):** 10–11 AM Practicals: Overview to UIP (UIP 1&2) (DOAP & SGT 34); 11 AM–12 PM Details of Different Vaccines (DOAP & SGT 35, SGT 36); 12–1 PM Visit to UIP (OPD) (SGT 37/DOAP/Integrated) — *Dr. Anjali Salve*
+* **12-Dec-2026 (Sat):** 10 AM–12 PM Visit to UHTC (DOAP/SGT 38, DOAP/SGT 39); 12–1 PM Vital Stats Part 1 (SGT 40) — *UG Teaching Team*
+
+### Week 3 (14-Dec-2026 to 19-Dec-2026)
+* **14-Dec-2026 (Mon):** 10–11 AM Vital Stats Part 2 (SGT 41); 11 AM–1 PM National Immunization Schedule & AEFI (SGT 42/DOAP, SGT 43/DOAP) — *Dr. Aman Mhaske*
+* **15-Dec-2026 (Tue):** 10 AM–1 PM Case Presentation Under five AGE; Case Presentation Under five Fever with rash; Discussion on under five; Seminar on Communication Skills (AETCOM/DOAP & SGT 44, SGT 45, SGT 46, SGT 47) — *Dr. Pranita Dharmadhikari*
+* **16-Dec-2026 (Wed):** 10–11 AM Family Adoption Program Visit 4,5,6 (SGT 48/DOAP); 11 AM–12 PM Follow-up visit to Family 1,2,3 (SGT 49/DOAP); 12–1 PM IEC session on AFI, vector-borne diseases, and control measures (SDL 4/SGT 50/Integrated) — *UG Teaching Team*
+* **17-Dec-2026 (Thu):** 10–11 AM Orientation to NTEP (SGT 50/DOAP); 11 AM–1 PM Public Health visit to DOTS centre (SGT 51/DOAP, SGT 52/DOAP, SGT 53/DOAP) — *UG Teaching Resident*
+* **18-Dec-2026 (Fri):** 10 AM–1 PM Biostats lecture series III: 1. Paired "t" Test; 2. Unpaired "t" Test; 3. X² Test (SGT 54, SGT 55, SGT 56) — *Dr. Erum Naaz*
+* **19-Dec-2026 (Sat):** 10–11 AM Case presentation HTN (SGT 57/DOAP); 11 AM–12 PM Case presentation DM (SGT 58/DOAP); 12–1 PM Discussion on NCD & Seminar on Organ Donation (SGT 59/SDL 5/Integrated) — *UG Teaching Resident*
+
+### Week 4 (21-Dec-2026 to 27-Dec-2026)
+* **21-Dec-2026 (Mon):** 10–11 AM Family Adoption Program Visit 7,8,9 (AETCOM/DOAP & SGT 60); 11 AM–12 PM Follow-up visit to Family 1,2,3 (AETCOM/DOAP & SGT 61); 12–1 PM Multidisciplinary health camp (AETCOM/DOAP & SGT 62) — *UG Teaching Team*
+* **22-Dec-2026 (Tue):** 10 AM–1 PM Biostats lecture series IV: 1. Correlation and Regression; 2. Common Statistical Fallacies (SGT 63, SGT 64, SGT 65) — *Dr. Nikhil Honale*
+* **23-Dec-2026 (Wed):** 10 AM–1 PM Visit to EIRC (Early Intervention and Rehabilitation Center for Children) (SGT 66/DOAP, SGT 67/DOAP, SGT 68/DOAP) — *UG Teaching Team*
+* **24-Dec-2026 (Thu):** 10 AM–1 PM FAP Seminar Presentation — *Dr. Khushi Agroya* *(Note: Chief has Microbiology Supplementary Exam)*
+* **25-Dec-2026 (Fri):** HOLIDAY
+* **26-Dec-2026 (Sat):** 10 AM–1 PM FAP log book & Journal Correction; Term end exam (100 marks: Spots, Biostatistics, Case, Viva, Log book & Journal — 20 Marks each) — *UG Teaching Team*
+* **27-Dec-2026 (Sun):** HOLIDAY
+
+### 📌 Mandatory Batch B Clerkship Protocols
+* Complete journals & get corrected by respective teachers on the **same day** of practical/visit.
+* Prepare **IEC material** on the given topic **1 day prior**.
+* SR, RMO and CDO plan FAP session activities 2–3 days prior to family visits.
 
 ---
 
@@ -1030,7 +1077,7 @@
 * **Lecture 05 • 25-Nov-2026 (Wed, 2–3 PM)**
   - Topic: Prolonged Pregnancy and Post-term Delivery (OG 13.2)
   - Faculty: Dr. Pallavi
-* **Lecture 06 • 01-Dec-2026 (Tue, 9–10 AM)**
+* **Lecture 06 • 01-Dec-2026 (Tue, 1–2 PM — Swapped with PSM)**
   - Topic: Antepartum Haemorrhage: Placenta Praevia (OG 10.1)
   - Faculty: Dr. Vandana
 * **Lecture 07 • 02-Dec-2026 (Wed, 2–3 PM)**
