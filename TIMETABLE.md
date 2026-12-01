@@ -222,10 +222,10 @@
 ## 📅 Daily Timetable — 01-Dec-2026 (Tuesday) ✅ Swapped (9–10 AM PSM ↔ 1–2 PM OBGY)
 * **08:00 AM – 09:00 AM:** Ophthalmology Lecture — Infective Conjunctivitis (Faculty: Dr. Shraddha | Venue: Room 402)
 * **09:00 AM – 10:00 AM:** Community Medicine Lecture — National Tuberculosis Elimination Programme (NTEP) [CM 8.3] (Faculty: Dr. Subhankar Padhi | Venue: Room 402) *(Swapped from 01:00 PM – 02:00 PM with OBGY)*
-* **10:00 AM – 01:00 PM:** Clinical Posting — Community Medicine Clerkship-2 (Batch B, Venue: 506/IDSP Hall): Overview to Family Planning and National Programme (SGT 4); Mechanism of action, advantages, disadvantages, and eligibility criteria for all Methods (SGT 5); Demonstration of FP models, Counselling protocols (SGT 6/DOAP) — Dr. Aman Mhaske
+* **10:00 AM – 01:00 PM:** Clinical Posting — Community Medicine Clerkship-2 (Batch B, Venue: 506/IDSP Hall): Overview to Family Planning and National Programme (10–11 AM, SGT 4); Mechanism of action, advantages, disadvantages, and eligibility criteria for all Methods (11 AM–12 PM, SGT 5); Demonstration of FP models, Counselling protocols (12–1 PM, SGT 6/DOAP) — Dr. Aman Mhaske
 * **01:00 PM – 02:00 PM:** Obstetrics & Gynaecology (OBGY) Lecture — Antepartum Haemorrhage: Placenta Praevia (OG 10.1) (Faculty: Dr. Vandana | Venue: Room 402) *(Swapped from 09:00 AM – 10:00 AM with Community Medicine)*
-* **02:00 PM – 03:00 PM:** ENT Lecture — Otosclerosis & Stapes Surgery (Venue: Room 402)
-* **03:00 PM – 04:00 PM:** Paediatrics — Awaiting Schedule / Not Commenced ⚠️
+* **02:00 PM – 03:00 PM:** ENT Lecture — Otosclerosis & Stapedectomy (Faculty: Dr. Meena Kale | Venue: Room 402)
+* **03:00 PM – 04:00 PM:** Paediatrics — Not conducted (Awaiting schedule / Not commenced) ⚠️
 
 ---
 
