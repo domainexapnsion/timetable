@@ -214,9 +214,9 @@
 ## 📅 Daily Timetable — 02-Dec-2026 (Wednesday) ✅ Updated (CR Mitesh TNMC)
 * **09:00 AM – 10:00 AM:** FMT Lecture — Firearm injuries - II: Wound ballistics, blast injuries, preservation & dispatch of trace evidences, confirmation tests (Faculty: Dr. Vaibhav Sharma | Venue: Room 502) *(Swapped from 01:00 PM – 02:00 PM)*
 * **10:00 AM – 01:00 PM:** Clinical Posting — Community Medicine Clerkship-2 (Batch B, Venue: 506/IDSP Hall): Case Presentation 1 ANC (10–11 AM, SGT 7/DOAP); Case Presentation 2 PNC (11 AM–12 PM, SGT 8/DOAP); Discussion on ANC/PNC (12–1 PM, SGT 9) — Dr. Rashmi Sawant
-* **01:00 PM – 02:00 PM:** General Surgery Lecture — Informed Consent in Surgery (Faculty: Dr. Asma Khalife | Venue: Room 502) *(Swapped from 09:00 AM – 10:00 AM)*
-* **02:00 PM – 03:00 PM:** Obstetrics & Gynaecology (OBGY) Lecture — Rh-Negative Pregnancy & Isoimmunization (OG 12.1) (Faculty: Dr. Aishwarya | Venue: Room 502)
-* **03:00 PM – 04:00 PM:** Medicine Lecture (SDL 2) — Cholelithiasis & Cholecystitis (Faculty: Dr. Prakruti | Venue: Room 502/302)
+* **01:00 PM – 02:00 PM:** General Surgery Lecture — Informed Consent in Surgery (Faculty: Dr. Asma Khalife | Venue: Room 502) *(Swapped from 09:00 AM – 10:00 AM)* — ❌ **CANCELLED**
+* **02:00 PM – 03:00 PM:** Obstetrics & Gynaecology (OBGY) Lecture — Rh-Negative Pregnancy & Isoimmunization (OG 12.1) (Faculty: Dr. Aishwarya | Venue: Room 502) — ❌ **CANCELLED**
+* **03:00 PM – 04:00 PM:** Medicine Lecture (SDL 2) — Cholelithiasis & Cholecystitis (Faculty: Dr. Prakruti | Venue: Room 502/302) — ❌ **CANCELLED**
 
 ---
 
@@ -310,7 +310,7 @@
   - Topic: Cancer – Early Detection and Role of MDT Approach
   - Faculty: Dr. Nitin Borle
 
-* **Lecture 05 • 02-Dec-2026 (Wed)**
+* **Lecture 05 • 02-Dec-2026 (Wed)** *(Cancelled on 02-Dec-2026)*
   - Topic: Informed Consent in Surgery
   - Faculty: Dr. Asma Khalife
 
@@ -874,7 +874,7 @@
 * **Lecture 09 • 30-Nov-2026 (Mon, 9–10 AM)**
   - Topic: Investigations & Treatment of GI Bleed & Acid Peptic Disease
   - Faculty: Dr. Swapnil
-* **Lecture 10 • 02-Dec-2026 (Wed, 3–4 PM)**
+* **Lecture 10 • 02-Dec-2026 (Wed, 3–4 PM)** *(Cancelled on 02-Dec-2026)*
   - Topic: SDL 2 — Cholelithiasis & Cholecystitis
   - Faculty: Dr. Prakruti
 * **Lecture 11 • 07-Dec-2026 (Mon, 9–10 AM)**
@@ -1081,7 +1081,7 @@
 * **Lecture 06 • 01-Dec-2026 (Tue, 1–2 PM)** *(Cancelled on 01-Dec-2026)*
   - Topic: Antepartum Haemorrhage: Placenta Praevia (OG 10.1)
   - Faculty: Dr. Vandana
-* **Lecture 07 • 02-Dec-2026 (Wed, 2–3 PM)**
+* **Lecture 07 • 02-Dec-2026 (Wed, 2–3 PM)** *(Cancelled on 02-Dec-2026)*
   - Topic: Rh-Negative Pregnancy & Isoimmunization (OG 12.1)
   - Faculty: Dr. Aishwarya
 * **Lecture 08 • 08-Dec-2026 (Tue, 9–10 AM)**
