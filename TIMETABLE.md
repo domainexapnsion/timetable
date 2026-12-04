@@ -196,7 +196,7 @@
 ---
 
 ## 📅 Daily Timetable — 04-Dec-2026 (Friday)
-* **09:00 AM – 10:00 AM:** FMT (SGL) — Regional Injuries: Describe and discuss regional injuries to head (Scalp wounds, fracture skull, intracranial haemorrhages, coup and contrecoup injuries), neck, chest, abdomen, limbs, genital organs, spinal cord and skeleton (Faculty: Dr. Digvijay Jadhav | Venue: Room 402/502)
+* **09:00 AM – 10:00 AM:** FMT (SGL) — Regional Injuries: Describe and discuss regional injuries to head (Scalp wounds, fracture skull, intracranial haemorrhages, coup and contrecoup injuries), neck, chest, abdomen, limbs, genital organs, spinal cord and skeleton (Faculty: Dr. Digvijay Jadhav | Venue: Room 402/502) — ❌ **CANCELLED**
 * **10:00 AM – 01:00 PM:** Clinical Posting — Community Medicine Clerkship-2 (Batch B, Venue: 506/IDSP Hall): Introduction to Public Health Administration & Mumbai Public Health System (10–11 AM, SGT 13, SGT 14); Public Health visit to MOH (11 AM–1 PM, SGT 15/DOAP, SGT 16/DOAP, SGT 17/DOAP) — UG Teaching Team
 * **01:00 PM – 02:00 PM:** Community Medicine Lecture — HOD Ma'am (Venue: Room 302)
 * **02:00 PM – 03:00 PM:** General Surgery (SGD/SDL) — Burns (Faculty: Lect. Of Dr. RGP Unit | Venue: Room 402)
@@ -1270,7 +1270,7 @@
   - Topic: 6 Firearminjuries-II            01:00pmt Describeanddiscusswound       2:00pm bal istics-differenttypesof firearminjuries,blastinjuries andtheir interpretation, preservationanddispatchof traceevidencesincasesof firearmandblastinjuries, varioustestsrelatedto confirmationofuseoffirearms
   - Faculty: Dr. VaibhavSharma
 
-* **Session 15 • 04-Dec-2026 (Fri) — SGL Practical / Tutorial**
+* **Session 15 • 04-Dec-2026 (Fri) — SGL Practical / Tutorial** *(Cancelled on 04-Dec-2026)*
   - Time: 09:00 AM – 10:00 AM
   - Topic: egionalInjuries                 9:00amto Describeanddiscussregional      10:00am injuriestohead(Scalp wounds,fractureskul , intracranialhaemorrhages, coupandcontrecoup injuries),neck,chest,abdomen, limbs,genitalorgans,spinal cordandskeleton
   - Faculty: Dr. DigvijayJadhav
