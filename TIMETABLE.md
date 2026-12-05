@@ -195,6 +195,12 @@
 
 ---
 
+## 📅 Daily Timetable — 05-Dec-2026 (Saturday)
+* **09:00 AM – 10:00 AM:** Paediatrics — Not conducted (Awaiting schedule / Not commenced)
+* **10:00 AM – 01:00 PM:** Clinical Posting — Community Medicine Clerkship-2 (Batch B, Venue: 506/IDSP Hall): National Immunization Schedule & AEFI (SGT 42/DOAP, SGT 43/DOAP) — Dr. Aman Mhaske *(Moved from 14-Dec-2026; Disaster Management taken on 03-Dec-2026)*
+
+---
+
 ## 📅 Daily Timetable — 04-Dec-2026 (Friday)
 * **09:00 AM – 10:00 AM:** FMT (SGL) — Regional Injuries: Describe and discuss regional injuries to head (Scalp wounds, fracture skull, intracranial haemorrhages, coup and contrecoup injuries), neck, chest, abdomen, limbs, genital organs, spinal cord and skeleton (Faculty: Dr. Digvijay Jadhav | Venue: Room 402/502) — ❌ **CANCELLED**
 * **10:00 AM – 01:00 PM:** Clinical Posting — Community Medicine Clerkship-2 (Batch B, Venue: 506/IDSP Hall): Introduction to Public Health Administration & Mumbai Public Health System (10–11 AM, SGT 13, SGT 14); Public Health visit to MOH (11 AM–1 PM, SGT 15/DOAP, SGT 16/DOAP, SGT 17/DOAP) — UG Teaching Team
@@ -774,7 +780,7 @@
 * **02-Dec-2026 (Wed):** 10–11 AM Case Presentation 1 ANC (SGT 7/DOAP); 11 AM–12 PM Case Presentation 2 PNC (SGT 8/DOAP); 12–1 PM Discussion on ANC/PNC (SGT 9) — *Dr. Rashmi Sawant*
 * **03-Dec-2026 (Thu):** 10 AM–1 PM Seminar on Disaster Management (SDL 1/SGT 18, SDL 2/SGT 19, SDL 3/SGT 20) — *Dr. Roshni Remold* *(Moved from 05-Dec-2026)*
 * **04-Dec-2026 (Fri):** 10–11 AM Introduction to Public Health Administration & Mumbai Public Health System (SGT 13, SGT 14); 11 AM–1 PM Public Health visit to MOH (SGT 15/DOAP, SGT 16/DOAP, SGT 17/DOAP) — *UG Teaching Team*
-* **05-Dec-2026 (Sat):** 10 AM–1 PM Topic TBD *(Disaster Management taken on 03-Dec; Biostats lecture series I confirmation pending)*
+* **05-Dec-2026 (Sat):** 10 AM–1 PM National Immunization Schedule & AEFI (SGT 42/DOAP, SGT 43/DOAP) — *Dr. Aman Mhaske* *(Moved from 14-Dec-2026)*
 
 ### Week 2 (07-Dec-2026 to 12-Dec-2026)
 * **07-Dec-2026 (Mon):** 10–11 AM Practicals: Bacteriology, Parasitology (DOAP/SGT 21, SGT 22/DOAP); 11 AM–1 PM Public health visit to BMW management cell (SGT 23/DOAP, SGT 24/DOAP) — *Dr. Subhashri Subhadarssini*
@@ -785,7 +791,7 @@
 * **12-Dec-2026 (Sat):** 10 AM–12 PM Visit to UHTC (DOAP/SGT 38, DOAP/SGT 39); 12–1 PM Vital Stats Part 1 (SGT 40) — *UG Teaching Team*
 
 ### Week 3 (14-Dec-2026 to 19-Dec-2026)
-* **14-Dec-2026 (Mon):** 10–11 AM Vital Stats Part 2 (SGT 41); 11 AM–1 PM National Immunization Schedule & AEFI (SGT 42/DOAP, SGT 43/DOAP) — *Dr. Aman Mhaske*
+* **14-Dec-2026 (Mon):** 10–11 AM Vital Stats Part 2 (SGT 41) — *Dr. Aman Mhaske* *(11 AM–1 PM National Immunization Schedule & AEFI [SGT 42/DOAP, SGT 43/DOAP] taken early on 05-Dec-2026; 03-Dec Biostats lecture series I pending reschedule)*
 * **15-Dec-2026 (Tue):** 10 AM–1 PM Case Presentation Under five AGE; Case Presentation Under five Fever with rash; Discussion on under five; Seminar on Communication Skills (AETCOM/DOAP & SGT 44, SGT 45, SGT 46, SGT 47) — *Dr. Pranita Dharmadhikari*
 * **16-Dec-2026 (Wed):** 10–11 AM Family Adoption Program Visit 4,5,6 (SGT 48/DOAP); 11 AM–12 PM Follow-up visit to Family 1,2,3 (SGT 49/DOAP); 12–1 PM IEC session on AFI, vector-borne diseases, and control measures (SDL 4/SGT 50/Integrated) — *UG Teaching Team*
 * **17-Dec-2026 (Thu):** 10–11 AM Orientation to NTEP (SGT 50/DOAP); 11 AM–1 PM Public Health visit to DOTS centre (SGT 51/DOAP, SGT 52/DOAP, SGT 53/DOAP) — *UG Teaching Resident*
