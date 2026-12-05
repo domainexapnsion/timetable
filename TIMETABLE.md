@@ -199,14 +199,14 @@
 * **09:00 AM – 10:00 AM:** FMT (SGL) — Regional Injuries: Describe and discuss regional injuries to head (Scalp wounds, fracture skull, intracranial haemorrhages, coup and contrecoup injuries), neck, chest, abdomen, limbs, genital organs, spinal cord and skeleton (Faculty: Dr. Digvijay Jadhav | Venue: Room 402/502) — ❌ **CANCELLED**
 * **10:00 AM – 01:00 PM:** Clinical Posting — Community Medicine Clerkship-2 (Batch B, Venue: 506/IDSP Hall): Introduction to Public Health Administration & Mumbai Public Health System (10–11 AM, SGT 13, SGT 14); Public Health visit to MOH (11 AM–1 PM, SGT 15/DOAP, SGT 16/DOAP, SGT 17/DOAP) — UG Teaching Team
 * **01:00 PM – 02:00 PM:** Community Medicine Lecture — HOD Ma'am (Venue: Room 302)
-* **02:00 PM – 03:00 PM:** General Surgery (SGD/SDL) — Burns (Faculty: Lect. Of Dr. RGP Unit | Venue: Room 402)
+* **02:00 PM – 03:00 PM:** General Surgery (SGD/SDL) — Burns (Faculty: Lect. Of Dr. RGP Unit | Venue: Room 402) — ❌ **CANCELLED**
 * **03:00 PM – 04:00 PM:** Community Medicine Lecture — National Mental Health Programme [CM 15.1] *(Rescheduled to 01:00 PM – 02:00 PM)*
 
 ---
 
 ## 📅 Daily Timetable — 03-Dec-2026 (Thursday)
 * **09:00 AM – 10:00 AM:** ENT Lecture — Facial Nerve Anatomy, Topodiagnosis & Facial Nerve Palsy (Faculty: Dr. Siva | Venue: Room 402)
-* **10:00 AM – 01:00 PM:** Clinical Posting — Community Medicine Clerkship-2 (Batch B, Venue: 506/IDSP Hall): Biostats lecture series I: 1. Standard Error of Mean; 2. Standard Error of Proportion (SGT 10, SGT 11, SGT 12) — Dr. Komal Dhumal
+* **10:00 AM – 01:00 PM:** Clinical Posting — Community Medicine Clerkship-2 (Batch B, Venue: 506/IDSP Hall): Seminar on Disaster Management (SDL 1/SGT 18, SDL 2/SGT 19, SDL 3/SGT 20) — Dr. Roshni Remold *(Moved from 05-Dec-2026)*
 * **01:00 PM – 02:00 PM:** Ophthalmology Lecture — Non-infective Conjunctivitis (Faculty: Dr. Anujja | Venue: Room 302/402)
 
 ---
@@ -443,7 +443,7 @@
   - Faculty: Lect. Of Dr. JSP Unit
   - Venue: Room 502
 
-* **04-Dec-2026 (Fri) • 02:00 PM – 03:00 PM**
+* **04-Dec-2026 (Fri) • 02:00 PM – 03:00 PM** *(Cancelled on 04-Dec-2026)*
   - Topic: Burns
   - Faculty: Lect. Of Dr. RGP Unit
   - Venue: Room 402
@@ -772,9 +772,9 @@
 * **30-Nov-2026 (Mon):** 10–11 AM Orientation to clerkship (SGT 1); 11 AM–12 PM Orientation to case history taking (SGT 2); 12–1 PM Orientation to case Sociodemographic characteristics & Clinical Examination (SGT 3) — *Dr. Rashmi Sawant / Dr. Roshni Remold*
 * **01-Dec-2026 (Tue):** 10–11 AM Overview to Family Planning and National Programme (SGT 4); 11 AM–12 PM Mechanism of action, advantages, disadvantages, and eligibility criteria for all Methods (SGT 5); 12–1 PM Demonstration of FP models, Counselling protocols (SGT 6/DOAP) — *Dr. Aman Mhaske*
 * **02-Dec-2026 (Wed):** 10–11 AM Case Presentation 1 ANC (SGT 7/DOAP); 11 AM–12 PM Case Presentation 2 PNC (SGT 8/DOAP); 12–1 PM Discussion on ANC/PNC (SGT 9) — *Dr. Rashmi Sawant*
-* **03-Dec-2026 (Thu):** 10 AM–1 PM Biostats lecture series I: 1. Standard Error of Mean; 2. Standard Error of Proportion (SGT 10, SGT 11, SGT 12) — *Dr. Komal Dhumal*
+* **03-Dec-2026 (Thu):** 10 AM–1 PM Seminar on Disaster Management (SDL 1/SGT 18, SDL 2/SGT 19, SDL 3/SGT 20) — *Dr. Roshni Remold* *(Moved from 05-Dec-2026)*
 * **04-Dec-2026 (Fri):** 10–11 AM Introduction to Public Health Administration & Mumbai Public Health System (SGT 13, SGT 14); 11 AM–1 PM Public Health visit to MOH (SGT 15/DOAP, SGT 16/DOAP, SGT 17/DOAP) — *UG Teaching Team*
-* **05-Dec-2026 (Sat):** 10 AM–1 PM Seminar on Disaster Management (SDL 1/SGT 18, SDL 2/SGT 19, SDL 3/SGT 20) — *Dr. Roshni Remold*
+* **05-Dec-2026 (Sat):** 10 AM–1 PM Topic TBD *(Disaster Management taken on 03-Dec; Biostats lecture series I confirmation pending)*
 
 ### Week 2 (07-Dec-2026 to 12-Dec-2026)
 * **07-Dec-2026 (Mon):** 10–11 AM Practicals: Bacteriology, Parasitology (DOAP/SGT 21, SGT 22/DOAP); 11 AM–1 PM Public health visit to BMW management cell (SGT 23/DOAP, SGT 24/DOAP) — *Dr. Subhashri Subhadarssini*
