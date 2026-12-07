@@ -195,6 +195,15 @@
 
 ---
 
+## 📅 Daily Timetable — 07-Dec-2026 (Monday)
+* **09:00 AM – 10:00 AM:** Medicine Lecture — Liver Disorders: Hyperbilirubinemia, ALD & DILI (Etiology & Pathophysiology) (Faculty: Dr. Aditya | Venue: Room 502) — ❌ **CANCELLED**
+* **10:00 AM – 01:00 PM:** Clinical Posting — Community Medicine Clerkship-2 (Batch B, Venue: 506/IDSP Hall): Practicals: Bacteriology, Parasitology (10–11 AM, DOAP/SGT 21, SGT 22/DOAP); Public health visit to BMW management cell (11 AM–1 PM, SGT 23/DOAP, SGT 24/DOAP) — Dr. Subhashri Subhadarssini
+* **01:00 PM – 02:00 PM:** General Surgery (SGD/SDL) — Medicolegal aspects in burn injuries (Faculty: Lect. Of Dr. JSP Unit | Venue: Room 502)
+* **02:00 PM – 03:00 PM:** FMT Lecture — Regional injuries: Fall from height & vehicular injuries — Primary & secondary impact, secondary injuries, crush syndrome, railway spine (Faculty: Dr. Digvijay Jadhav | Venue: Room 402/502) — ❌ **CANCELLED**
+* **03:00 PM – 04:00 PM:** Community Medicine Lecture — Integrated Management of Neonatal and Childhood Illness (IMNCI) [CM 10.5] (Faculty: Dr. Nikhil Honale | Venue: Room 402)
+
+---
+
 ## 📅 Daily Timetable — 05-Dec-2026 (Saturday)
 * **09:00 AM – 10:00 AM:** Paediatrics — Not conducted (Awaiting schedule / Not commenced)
 * **10:00 AM – 01:00 PM:** Clinical Posting — Community Medicine Clerkship-2 (Batch B, Venue: 506/IDSP Hall): National Immunization Schedule & AEFI (SGT 42/DOAP, SGT 43/DOAP) — Dr. Aman Mhaske *(Moved from 14-Dec-2026; Disaster Management taken on 03-Dec-2026)*
@@ -883,7 +892,7 @@
 * **Lecture 10 • 02-Dec-2026 (Wed, 3–4 PM)** *(Cancelled on 02-Dec-2026)*
   - Topic: SDL 2 — Cholelithiasis & Cholecystitis
   - Faculty: Dr. Prakruti
-* **Lecture 11 • 07-Dec-2026 (Mon, 9–10 AM)**
+* **Lecture 11 • 07-Dec-2026 (Mon, 9–10 AM)** *(Cancelled on 07-Dec-2026)*
   - Topic: Liver Disorders — Hyperbilirubinemia, ALD & DILI (Etiology & Pathophysiology)
   - Faculty: Dr. Aditya
 * **Lecture 12 • 09-Dec-2026 (Wed, 3–4 PM)**
@@ -1281,7 +1290,7 @@
   - Topic: egionalInjuries                 9:00amto Describeanddiscussregional      10:00am injuriestohead(Scalp wounds,fractureskul , intracranialhaemorrhages, coupandcontrecoup injuries),neck,chest,abdomen, limbs,genitalorgans,spinal cordandskeleton
   - Faculty: Dr. DigvijayJadhav
 
-* **Session 16 • 07-Dec-2026 (Mon) — Theory Lecture**
+* **Session 16 • 07-Dec-2026 (Mon) — Theory Lecture** *(Cancelled on 07-Dec-2026)*
   - Time: 2:00 PM – 3:00 PM
   - Topic: Regionalinjuries                2:00pm-3 Describeanddiscuss injuriesrelatedtofallfrom heightandvehicularinjuries– PrimaryandSecondary impact,Secondaryinjuries, crushsyndrome,railwayspine
   - Faculty: Dr. DigvijayJadhav
