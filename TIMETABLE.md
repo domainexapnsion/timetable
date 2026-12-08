@@ -196,8 +196,8 @@
 ---
 
 ## 📅 Daily Timetable — 08-Dec-2026 (Tuesday)
-* **08:00 AM – 09:00 AM:** Ophthalmology Lecture — Dry eye (Faculty: Dr. Sanoja | Venue: Room 302/402) — ❌ **CANCELLED**
-* **09:00 AM – 10:00 AM:** OBGY Lecture — Antepartum Haemorrhage: Abruptio Placentae & Vasa Praevia (OG 10.1) (Faculty: Dr. Vandana | Venue: Room 402)
+* **08:00 AM – 09:00 AM:** OBGY Lecture — Antepartum Haemorrhage: Abruptio Placentae & Vasa Praevia (OG 10.1) (Faculty: Dr. Vandana | Venue: Room 402) *(Swapped from 09:00 AM – 10:00 AM)*
+* **09:00 AM – 10:00 AM:** Ophthalmology Lecture — Dry eye (Faculty: Dr. Sanoja | Venue: Room 302/402) *(Swapped from 08:00 AM – 09:00 AM)*
 * **10:00 AM – 01:00 PM:** Clinical Posting — Community Medicine Clerkship-2 (Batch B, Venue: 506/IDSP Hall): Case Presentation AFI (10–11 AM, SGT 25/DOAP); Case Presentation Dengue/Malaria (11 AM–12 PM, SGT 26/DOAP); Discussion on AFI, Dengue, Malaria (12–1 PM, SGT 27/Integrated) — Dr. Pooja Agrawal
 * **01:00 PM – 02:00 PM:** Community Medicine Lecture — Universal Immunization Programme [CM 10.5] (Faculty: Dr. Subhana Siyad | Venue: Room 402)
 * **02:00 PM – 03:00 PM:** ENT Lecture — Peripheral Vertigo & Meniere's Disease (Faculty: Dr. Aditi Achari | Venue: Room 402)
@@ -1018,7 +1018,7 @@
 * **07 • 26-Nov-2026 (Thu, 1–2 PM):** Proptosis — Dr. Darshana ma'am / Dr. Rashmi
 * **08 • 01-Dec-2026 (Tue, 8–9 AM):** Infective Conjunctivitis — Dr. Shraddha
 * **09 • 03-Dec-2026 (Thu, 1–2 PM):** Non-infective Conjunctivitis — Dr. Anujja
-* **10 • 08-Dec-2026 (Tue, 8–9 AM):** Dry eye — Dr. Sanoja *(Cancelled on 08-Dec-2026)*
+* **10 • 08-Dec-2026 (Tue, 9–10 AM — Swapped with OBGY):** Dry eye — Dr. Sanoja
 * **11 • 10-Dec-2026 (Thu, 1–2 PM):** Corneal ulcer — Dr. Salma
 * **12 • 15-Dec-2026 (Tue, 8–9 AM):** Infective Keratitis — Dr. Twinkle
 * **13 • 17-Dec-2026 (Thu, 1–2 PM):** Non-infective Keratitis — Dr. Twinkle
