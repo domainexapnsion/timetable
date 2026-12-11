@@ -7,7 +7,7 @@
 <title>Timetable Board</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Patrick+Hand&display=swap">
 <style>
-:root{box-sizing:border-box;color-scheme:light;--ink:#1d4ed8;--navy:#12306e;--hi:#cfe3ff;--err:#c2410c;
+:root{box-sizing:border-box;color-scheme:light;--ink:#1d4ed8;--navy:#12306e;--hi:#cfe3ff;--err:#c2410c;--safe:#15803d;--warn:#b45309;
 --head:"Caveat Brush","Segoe Print","Bradley Hand","Marker Felt","Comic Sans MS",cursive;--body:"Patrick Hand","Segoe Print","Bradley Hand","Comic Sans MS",cursive}
 *{box-sizing:border-box}
 html,body{margin:0}
@@ -291,6 +291,7 @@ const timeOrder=tm=>{
  if(tm.includes('9–10')||tm.includes('9-10'))return 9;
  if(tm.includes('10 am')||tm.includes('10-1'))return 10;
  if(tm.includes('1–2')||tm.includes('1-2'))return 13;
+ if(tm.includes('2:15'))return 14.25;
  if(tm.includes('2–3')||tm.includes('2-3'))return 14;
  if(tm.includes('3–4')||tm.includes('3-4'))return 15;
  if(tm.includes('4–5')||tm.includes('4-5'))return 16;
@@ -869,7 +870,9 @@ const N={
    [38,75,'10 am–1 pm','Community Medicine Clerkship-2: Biostats lecture series II: 1. Standard Error of Difference Between two Means; 2. Standard Error of Difference between two Proportions (SGT 31, SGT 32, SGT 33) – Dr. Subhana Siyad (Venue 506/IDSP Hall)',0],
    [76,111,'10 am–1 pm','ENT Posting',0],
    [112,155,'10 am–1 pm','Ophthalmology Posting',0],
-   [1,155,'1–2 pm','Ophthalmology: Corneal ulcer – Dr. Salma (Venue 302/402)',0]
+   [1,155,'1–2 pm','Ophthalmology: Corneal ulcer – Dr. Salma (Venue 302/402)',0],
+   [1,155,'2–3 pm','FMT: Offline Lecture',0],
+   [1,155,'3–4 pm','FMT: Offline Lecture',0]
   ],
   '2026-12-11':[
    [1,155,'9–10 am','FMT (SGL): Thermal injury — Heat (hyperpyrexia, heat stroke, sunstroke, heat exhaustion, heat cramps) & cold (hypothermia, frostbite, trench foot, immersion foot) – Dr. Vaibhav Sharma (Venue 402/502)',0],
@@ -1026,7 +1029,7 @@ const DEFAULT_WEEKLY = {
 
 function isNotConducted(title) {
  if (!title) return false;
- const t = title.toLowerCase();
+ const t = title.replace(/\[[^\]]*\]/g, '').toLowerCase();
  return t.includes('rescheduled') || 
         t.includes('postponed') || 
         t.includes('cancelled') || 
@@ -1039,6 +1042,12 @@ function isNotConducted(title) {
         t.includes('college dismissed') ||
         t.includes('not commenced') ||
         t.includes('awaiting schedule');
+}
+
+function isPostingSlot(title) {
+ if (!title) return false;
+ const t = title.toLowerCase();
+ return t.includes('posting') || /\b(ot|opd)\b/.test(t) || t.includes('clerkship');
 }
 
 function getDailyClasses(targetDate, r) {
@@ -1129,13 +1138,25 @@ function tt(t,dept,br){
  $('tbox').style.display = 'block';
  if (it.length) {
   $('trows').innerHTML = it.map(x => {
-   const slotId = key + '_' + timeOrder(x[0]);
-   const isAbs = !!absences[slotId];
-   return '<div class="trow' + (x[2] ? ' rs' : '') + (isAbs ? ' is-absent' : '') + '" data-slot="' + slotId + '"><b>' + x[0] + '</b><span>' + x[1] + (isAbs ? '<span class="abs-tag">Absent</span>' : '') + '</span></div>';
+   const isHolidayRow = !!br || (x[1] && x[1].includes('(Holiday)'));
+   const slotId = isHolidayRow ? '' : (key + '_' + timeOrder(x[0]));
+   const isAbs = slotId ? !!absences[slotId] : false;
+   return '<div class="trow' + (x[2] ? ' rs' : '') + (isAbs ? ' is-absent' : '') + '"' + (slotId ? ' data-slot="' + slotId + '"' : '') + '><b>' + x[0] + '</b><span>' + x[1] + (isAbs ? '<span class="abs-tag">Absent</span>' : '') + '</span></div>';
   }).join('');
  } else {
   const isSun=t.getDay()===0;
   $('trows').innerHTML = '<div style="padding:10px 0;font-size:20px;opacity:0.75;font-style:italic">'+(isSun?'Sunday - No scheduled lectures or postings.':'No scheduled lectures or postings.')+'</div>';
+ }
+ updateAbsHint();
+}
+function updateAbsHint(){
+ const el = $('absHint');
+ if(!el) return;
+ const n = new Date(), today = new Date(n.getFullYear(), n.getMonth(), n.getDate());
+ if(selectedDate > today){
+  el.textContent = 'Future date: bunks saved here will count in % once this date arrives';
+ } else {
+  el.textContent = 'Tap any lecture to mark absent/present';
  }
 }
 function updateTT(target){
@@ -1208,15 +1229,13 @@ const SUBJ_CONFIG = {
 
 function classifySlot(title, isPrac) {
   if (isNotConducted(title)) return null;
-  const t = title.toLowerCase();
-  if (isPrac || t.includes('posting') || t.includes('ot (operation') || t.includes('opd (out-patient') || t.includes('clerkship')) {
-    return 'Posting';
-  }
-  if (t.includes('fmt') || t.includes('forensic')) return 'FMT';
-  if (t.includes('community medicine') || t.includes('cm:') || t.includes('psm') || t.includes('ncd')) return 'CM';
+  if (isPrac || isPostingSlot(title)) return 'Posting';
+  const t = title.replace(/\[[^\]]*\]/g, '').toLowerCase();
+  if (/\bfmt\b/.test(t) || t.includes('forensic')) return 'FMT';
+  if (t.includes('community medicine') || t.includes('cm:') || /\bpsm\b/.test(t) || /\bncd\b/.test(t)) return 'CM';
   if (t.includes('ophthalmology') || t.includes('op:')) return 'Ophthal';
-  if (t.includes('ent')) return 'ENT';
-  if (t.includes('surgery') || t.includes('medicine') || t.includes('obgy') || t.includes('paediatrics') || t.includes('pediatrics')) return 'Allied';
+  if (/\bent\b/.test(t) || t.includes('otorhinolaryngology')) return 'ENT';
+  if (t.includes('surgery') || t.includes('medicine') || t.includes('obgy') || t.includes('obstetrics') || t.includes('paediatrics') || t.includes('pediatrics')) return 'Allied';
   return 'Allied';
 }
 
@@ -1256,7 +1275,7 @@ function updateAttendanceSummary(){
       it.forEach(x=>{
     const tmNum=timeOrder(x[0]);
     const slotKey=k+'_'+tmNum;
-    const isPrac=x[1].toLowerCase().includes('posting')||x[1].includes('OT')||x[1].includes('OPD')||x[1].toLowerCase().includes('clerkship');
+    const isPrac=isPostingSlot(x[1]);
     const sKey = classifySlot(x[1], isPrac);
     if(!sKey) return;
 
@@ -1380,14 +1399,24 @@ function updateAttendanceSummary(){
 
  // Quick Posting Attendance Controls
  if($('bunkCount')) $('bunkCount').textContent = prMiss;
- const curSelSlot = toISO(selectedDate) + '_10';
+ const selIso = toISO(selectedDate);
+ const selPosting = getDailyClasses(selectedDate, roll).find(x => !isNotConducted(x[1]) && isPostingSlot(x[1]));
+ const curSelSlot = selPosting ? (selIso + '_' + timeOrder(selPosting[0])) : null;
  if($('btnTogglePostingBunk')){
-  const isMarked = !!absences[curSelSlot];
-  $('btnTogglePostingBunk').innerHTML = isMarked 
-    ? '✅ Marked Absent on ' + toISO(selectedDate) + ' (Tap to Unmark)' 
-    : '🚨 Mark Bunk for Selected Day (' + toISO(selectedDate) + ')';
-  $('btnTogglePostingBunk').style.borderColor = isMarked ? 'var(--safe)' : 'var(--err)';
-  $('btnTogglePostingBunk').style.color = isMarked ? 'var(--safe)' : 'var(--err)';
+  if(!curSelSlot){
+   $('btnTogglePostingBunk').disabled = true;
+   $('btnTogglePostingBunk').innerHTML = 'No Posting on ' + selIso;
+   $('btnTogglePostingBunk').style.borderColor = '#94a3b8';
+   $('btnTogglePostingBunk').style.color = '#64748b';
+  } else {
+   $('btnTogglePostingBunk').disabled = false;
+   const isMarked = !!absences[curSelSlot];
+   $('btnTogglePostingBunk').innerHTML = isMarked 
+     ? '✅ Marked Absent on ' + selIso + ' (Tap to Unmark)' 
+     : '🚨 Mark Bunk for Selected Day (' + selIso + ')';
+   $('btnTogglePostingBunk').style.borderColor = isMarked ? 'var(--safe)' : 'var(--err)';
+   $('btnTogglePostingBunk').style.color = isMarked ? 'var(--safe)' : 'var(--err)';
+  }
  }
  const listEl = $('postingBunksList');
  if(listEl){
@@ -1503,7 +1532,7 @@ function collectAbsenceDetails() {
         const tmNum = timeOrder(x[0]);
         const slotKey = k + '_' + tmNum;
         if (absences[slotKey]) {
-          const isPrac = x[1].toLowerCase().includes('posting') || x[1].includes('OT') || x[1].includes('OPD') || x[1].toLowerCase().includes('clerkship');
+          const isPrac = isPostingSlot(x[1]);
           details.push({
             date: k,
             time: x[0],
@@ -1595,7 +1624,9 @@ async function pullFromGoogleSheets() {
   }
 }
 function togglePostingBunkForSelectedDate(){
- const curSelSlot = toISO(selectedDate) + '_10';
+ const selPosting = getDailyClasses(selectedDate, roll !== null ? roll : 45).find(x => !isNotConducted(x[1]) && isPostingSlot(x[1]));
+ if(!selPosting) return;
+ const curSelSlot = toISO(selectedDate) + '_' + timeOrder(selPosting[0]);
  if(absences[curSelSlot]) delete absences[curSelSlot];
  else absences[curSelSlot] = true;
  localStorage.setItem('tnmc_absences', JSON.stringify(absences));

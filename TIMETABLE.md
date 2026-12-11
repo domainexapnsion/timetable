@@ -195,6 +195,15 @@
 
 ---
 
+## 📅 Daily Timetable — 10-Dec-2026 (Thursday) ✅ Updated
+* **09:00 AM – 10:00 AM:** ENT Lecture — D/D of Hearing Loss, Sudden Sensorineural Hearing Loss (SSNHL) & NIHL (Faculty: Dr. Rohan Fuladi | Venue: Room 402)
+* **10:00 AM – 01:00 PM:** Clinical Posting — Community Medicine Clerkship-2 (Batch B, Venue: 506/IDSP Hall): Biostats lecture series II: 1. Standard Error of Difference Between two Means; 2. Standard Error of Difference between two Proportions (SGT 31, SGT 32, SGT 33) — Dr. Subhana Siyad
+* **01:00 PM – 02:00 PM:** Ophthalmology Lecture — Corneal ulcer (Faculty: Dr. Salma | Venue: Room 302/402)
+* **02:00 PM – 03:00 PM:** FMT Lecture — Offline Lecture *(Conducted)*
+* **03:00 PM – 04:00 PM:** FMT Lecture — Offline Lecture *(Conducted)*
+
+---
+
 ## 📅 Daily Timetable — 08-Dec-2026 (Tuesday)
 * **08:00 AM – 09:00 AM:** OBGY Lecture — Antepartum Haemorrhage: Abruptio Placentae & Vasa Praevia (OG 10.1) (Faculty: Dr. Vandana | Venue: Room 402) *(Swapped from 09:00 AM – 10:00 AM)*
 * **09:00 AM – 10:00 AM:** Ophthalmology Lecture — Dry eye (Faculty: Dr. Sanoja | Venue: Room 302/402) *(Swapped from 08:00 AM – 09:00 AM)*
