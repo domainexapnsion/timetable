@@ -195,6 +195,15 @@
 
 ---
 
+## 📅 Daily Timetable — 14-Dec-2026 (Monday) ✅ Updated (CR Mitesh TNMC)
+* **09:00 AM – 10:00 AM:** Medicine Lecture — Liver Cirrhosis & Portal Hypertension — Pathophysiology, Evolution, Management, Complications & Indications for Liver Transplantation (Faculty: Dr. Girish Rajadhyaksha | Venue: Room 502) — ❌ **POSTPONED**
+* **10:00 AM – 01:00 PM:** Clinical Posting — Community Medicine Clerkship-2 (Batch B, Venue: 506/IDSP Hall): Vital Stats Part 2 (10–11 AM, SGT 41) — Dr. Aman Mhaske *(11 AM–1 PM National Immunization Schedule & AEFI [SGT 42/DOAP, SGT 43/DOAP] taken early on 05-Dec-2026)*
+* **01:00 PM – 02:00 PM:** General Surgery (SGD/SDL) — Medico legal aspects of wounds (Faculty: Lect. Of Dr. JSP Unit | Venue: Room 502)
+* **02:00 PM – 03:00 PM:** FMT Lecture — Examination and certificate of Injury (Faculty: Dr. Sharad Gaikwad | Venue: Room 402/502)
+* **03:00 PM – 04:00 PM:** Community Medicine Lecture — Concept of Health Planning and Planning Cycle [CM 16.1, CM 16.2] (Faculty: Dr. Satish Mali / Dr. Subhankar Padhi | Venue: Lecture Hall 302) ⚠️ **Venue changed to Lecture Hall 302**
+
+---
+
 ## 📅 Daily Timetable — 10-Dec-2026 (Thursday) ✅ Updated
 * **09:00 AM – 10:00 AM:** ENT Lecture — D/D of Hearing Loss, Sudden Sensorineural Hearing Loss (SSNHL) & NIHL (Faculty: Dr. Rohan Fuladi | Venue: Room 402)
 * **10:00 AM – 01:00 PM:** Clinical Posting — Community Medicine Clerkship-2 (Batch B, Venue: 506/IDSP Hall): Biostats lecture series II: 1. Standard Error of Difference Between two Means; 2. Standard Error of Difference between two Proportions (SGT 31, SGT 32, SGT 33) — Dr. Subhana Siyad
@@ -748,7 +757,7 @@
   - Method: LGT-20
   - Faculty: Dr. Armaity Dehmubed / Dr. Roshni Remold
 
-* **Lecture 18 • 14-Dec-2026 (Mon)**
+* **Lecture 18 • 14-Dec-2026 (Mon)** *(Venue: Lecture Hall 302)*
   - Competency: CM 16.1, CM 16.2
   - Topic: Concept of Health Planning and Planning Cycle
   - Method: LGT-21
@@ -917,7 +926,7 @@
 * **Lecture 12 • 09-Dec-2026 (Wed, 3–4 PM)**
   - Topic: Viral Hepatitis — Epidemiology, Microbiology, Immunology, Clinical Evolution, Management & Vaccination
   - Faculty: Dr. Mala Kaneria
-* **Lecture 13 • 14-Dec-2026 (Mon, 9–10 AM)**
+* **Lecture 13 • 14-Dec-2026 (Mon, 9–10 AM)** *(Postponed on 14-Dec-2026)*
   - Topic: Liver Cirrhosis & Portal Hypertension — Pathophysiology, Evolution, Management, Complications & Indications for Liver Transplantation
   - Faculty: Dr. Girish Rajadhyaksha
 * **Lecture 14 • 16-Dec-2026 (Wed, 3–4 PM)**
