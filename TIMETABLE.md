@@ -195,11 +195,21 @@
 
 ---
 
+## 📅 Daily Timetable — 15-Dec-2026 (Tuesday) ✅ Updated
+* **08:00 AM – 09:00 AM:** Ophthalmology Lecture — Infective Keratitis (Faculty: Dr. Twinkle | Venue: Room 302/402)
+* **09:00 AM – 10:00 AM:** Obstetrics & Gynaecology (OBGY) Lecture — Abnormalities of Placenta and Umbilical Cord (OG 16.3) (Faculty: Dr. Madhavi | Venue: Room 402) — ❌ **CANCELLED** *(Did not happen)*
+* **10:00 AM – 01:00 PM:** Clinical Posting — Community Medicine Clerkship-2 (Batch B, Venue: 506/IDSP Hall): Case Presentation Under five AGE; Case Presentation Under five Fever with rash; Discussion on under five; Seminar on Communication Skills (AETCOM/DOAP & SGT 44, SGT 45, SGT 46, SGT 47) — Dr. Pranita Dharmadhikari
+* **01:00 PM – 02:00 PM:** Community Medicine Lecture — Health Management Techniques, Health Planning in India and National Policies related to Health and Health Planning [CM 16.3, CM 16.4] (Faculty: Dr. Pranita Dharmadhikari | Venue: Room 402)
+* **02:00 PM – 03:00 PM:** ENT Lecture — National Programme for Prevention of Deafness (NPPCD), Noise & Environmental Pollution (Faculty: Dr. Meena Kale | Venue: Room 402)
+* **03:00 PM – 04:00 PM:** Paediatrics — Not conducted (Awaiting schedule / Not commenced)
+
+---
+
 ## 📅 Daily Timetable — 14-Dec-2026 (Monday) ✅ Updated (CR Mitesh TNMC)
 * **09:00 AM – 10:00 AM:** Medicine Lecture — Liver Cirrhosis & Portal Hypertension — Pathophysiology, Evolution, Management, Complications & Indications for Liver Transplantation (Faculty: Dr. Girish Rajadhyaksha | Venue: Room 502) — ❌ **POSTPONED**
 * **10:00 AM – 01:00 PM:** Clinical Posting — Community Medicine Clerkship-2 (Batch B, Venue: 506/IDSP Hall): Vital Stats Part 2 (10–11 AM, SGT 41) — Dr. Aman Mhaske *(11 AM–1 PM National Immunization Schedule & AEFI [SGT 42/DOAP, SGT 43/DOAP] taken early on 05-Dec-2026)*
-* **01:00 PM – 02:00 PM:** General Surgery (SGD/SDL) — Medico legal aspects of wounds (Faculty: Lect. Of Dr. JSP Unit | Venue: Room 502)
-* **02:00 PM – 03:00 PM:** FMT Lecture — Examination and certificate of Injury (Faculty: Dr. Sharad Gaikwad | Venue: Room 402/502)
+* **01:00 PM – 02:00 PM:** General Surgery (SGD/SDL) — Medico legal aspects of wounds (Faculty: Lect. Of Dr. JSP Unit | Venue: Room 502) — ❌ **CANCELLED**
+* **02:00 PM – 03:00 PM:** FMT Lecture — Examination and certificate of Injury (Faculty: Dr. Sharad Gaikwad | Venue: Room 402/502) — ❌ **CANCELLED**
 * **03:00 PM – 04:00 PM:** Community Medicine Lecture — Concept of Health Planning and Planning Cycle [CM 16.1, CM 16.2] (Faculty: Dr. Satish Mali / Dr. Subhankar Padhi | Venue: Lecture Hall 302) ⚠️ **Venue changed to Lecture Hall 302**
 
 ---
@@ -501,7 +511,7 @@
   - Faculty: Lect. Of Dr. RGP Unit
   - Venue: Room 402
 
-* **14-Dec-2026 (Mon) • 01:00 PM – 02:00 PM**
+* **14-Dec-2026 (Mon) • 01:00 PM – 02:00 PM** *(Cancelled on 14-Dec-2026)*
   - Topic: Medico legal aspects of wounds
   - Faculty: Lect. Of Dr. JSP Unit
   - Venue: Room 502
@@ -1133,7 +1143,7 @@
 * **Lecture 09 • 09-Dec-2026 (Wed, 2–3 PM)**
   - Topic: Intrauterine Fetal Death (IUFD) (OG 16.3)
   - Faculty: Dr. Medha
-* **Lecture 10 • 15-Dec-2026 (Tue, 9–10 AM)**
+* **Lecture 10 • 15-Dec-2026 (Tue, 9–10 AM)** *(Cancelled / Did not happen on 15-Dec-2026)*
   - Topic: Abnormalities of Placenta and Umbilical Cord (OG 16.3)
   - Faculty: Dr. Madhavi
 * **Lecture 11 • 16-Dec-2026 (Wed, 2–3 PM)**
@@ -1333,7 +1343,7 @@
   - Topic: Thermalinjury                  9:00amto Describetheclinicalfeatures,   10:00am post-mortemfindingand medicolegalaspectsofinjuries duetophysicalagentslikeheat (heat-hyper-pyrexia,heat stroke,sunstroke,heat exhaustion/prostration,heat cramps[miner’ scramp]or cold(systemic andlocalized hypothermia,frostbite, trenchfoot,immersionfoot
   - Faculty: Dr. VaibhavSharma
 
-* **Session 19 • 14-Dec-2026 (Mon) — Theory Lecture**
+* **Session 19 • 14-Dec-2026 (Mon) — Theory Lecture** *(Cancelled on 14-Dec-2026)*
   - Time: 2:00 PM – 3:00 PM
   - Topic: Examinationandcertificateof 2:00pm-3:00p Injury
   - Faculty: Dr. SharadGaikwad
