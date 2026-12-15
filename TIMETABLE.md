@@ -200,8 +200,8 @@
 * **09:00 AM – 10:00 AM:** Obstetrics & Gynaecology (OBGY) Lecture — Abnormalities of Placenta and Umbilical Cord (OG 16.3) (Faculty: Dr. Madhavi | Venue: Room 402) — ❌ **CANCELLED** *(Did not happen)*
 * **10:00 AM – 01:00 PM:** Clinical Posting — Community Medicine Clerkship-2 (Batch B, Venue: 506/IDSP Hall): Case Presentation Under five AGE; Case Presentation Under five Fever with rash; Discussion on under five; Seminar on Communication Skills (AETCOM/DOAP & SGT 44, SGT 45, SGT 46, SGT 47) — Dr. Pranita Dharmadhikari
 * **01:00 PM – 02:00 PM:** Community Medicine Lecture — Health Management Techniques, Health Planning in India and National Policies related to Health and Health Planning [CM 16.3, CM 16.4] (Faculty: Dr. Pranita Dharmadhikari | Venue: Room 402)
-* **02:00 PM – 03:00 PM:** ENT Lecture — National Programme for Prevention of Deafness (NPPCD), Noise & Environmental Pollution (Faculty: Dr. Meena Kale | Venue: Room 402)
-* **03:00 PM – 04:00 PM:** Paediatrics — Not conducted (Awaiting schedule / Not commenced)
+* **02:00 PM – 03:00 PM:** ENT Lecture — National Programme for Prevention of Deafness (NPPCD), Noise & Environmental Pollution (Faculty: Dr. Meena Kale | Venue: Room 402) — ❌ **CANCELLED** *(Did not happen)*
+* **03:00 PM – 04:00 PM:** Paediatrics Lecture *(Conducted)*
 
 ---
 
@@ -1215,7 +1215,7 @@
 * **09 • 03-Dec-2026 (Thu, 9–10 AM):** Facial Nerve Anatomy, Topodiagnosis & Facial Nerve Palsy — Dr. Siva
 * **10 • 08-Dec-2026 (Tue, 2–3 PM):** Peripheral Vertigo & Meniere's Disease — Dr. Aditi Achari
 * **11 • 10-Dec-2026 (Thu, 9–10 AM):** D/D of Hearing Loss, Sudden Sensorineural Hearing Loss (SSNHL) & NIHL — Dr. Rohan Fuladi
-* **12 • 15-Dec-2026 (Tue, 2–3 PM):** National Programme for Prevention of Deafness (NPPCD), Noise & Environmental Pollution — Dr. Meena Kale
+* **12 • 15-Dec-2026 (Tue, 2–3 PM):** National Programme for Prevention of Deafness (NPPCD), Noise & Environmental Pollution — Dr. Meena Kale *(Cancelled / Did not happen on 15-Dec-2026)*
 * **13 • 17-Dec-2026 (Thu, 9–10 AM):** AETCOM in ENT Practice: Doctor-Patient Communication — Dr. Siva
 * **14 • 22-Dec-2026 (Tue, 2–3 PM):** AETCOM in ENT: Breaking Bad News & Informed Consent — Dr. Aditi Achari
 * **15 • 24-Dec-2026 (Thu, 9–10 AM):** Anatomy of Nose and Paranasal Sinuses (PNS) — Dr. Sanjay Chhabria
