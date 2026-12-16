@@ -2,33 +2,33 @@ The best quotes feel like a realization, not a lecture. They make you see someth
 
 30 Quotes Worth Thinking About
 
-1. Steve Jobs — “You can't connect the dots looking forward; you can only connect them looking backwards.”
-2. Rabindranath Tagore — “Where the mind is without fear and the head is held high.”
-3. Albert Einstein — “The important thing is not to stop questioning.”
-4. Robert Frost — “The best way out is always through.” (Commonly attributed; exact source uncertain.)
-5. Marcus Aurelius — “The universe is change; our life is what our thoughts make it.”
-6. A.P.J. Abdul Kalam — “Dream, dream, dream. Dreams transform into thoughts and thoughts result in action.”
-7. Richard Feynman — “The first principle is that you must not fool yourself—and you are the easiest person to fool.”
-8. Steve Jobs — “Your time is limited, so don't waste it living someone else's life.”
-9. Socrates — “The unexamined life is not worth living.” (As recorded in Plato's Apology.)
-10. Charles Darwin — “A man who dares to waste one hour of time has not discovered the value of life.”
-11. J. Krishnamurti — “It is no measure of health to be well adjusted to a profoundly sick society.”
-12. Bruce Lee — “Absorb what is useful, discard what is useless, and add what is specifically your own.” (Wording varies across sources.)
-13. Friedrich Nietzsche — “He who has a why to live can bear almost any how.”
-14. Swami Vivekananda — “Arise, awake, and stop not till the goal is reached.” (From the Katha Upanishad, popularized by Vivekananda.)
-15. Mark Twain — “The secret of getting ahead is getting started.” (Attribution uncertain.)
-16. Benjamin Franklin — “An investment in knowledge pays the best interest.”
-17. Arthur Schopenhauer — “Talent hits a target no one else can hit; genius hits a target no one else can see.”
-18. Ralph Waldo Emerson — “To be yourself in a world that is constantly trying to make you something else is the greatest accomplishment.”
-19. Viktor Frankl — “When we are no longer able to change a situation, we are challenged to change ourselves.”
-20. Dr. B.R. Ambedkar — “Cultivation of mind should be the ultimate aim of human existence.”
-21. George Bernard Shaw — “Life isn't about finding yourself. Life is about creating yourself.” (Frequently misattributed; not reliably verified.)
-22. Carl Jung — “Who looks outside, dreams; who looks inside, awakes.”
-23. Theodore Roosevelt — “The credit belongs to the man who is actually in the arena.”
-24. Srinivasa Ramanujan — His mathematical notebooks offer a better window into his thinking than the many unverified motivational quotes attributed to him.
-25. Maya Angelou — “Nothing will work unless you do.”
-26. Epictetus — “It's not what happens to you, but how you react to it that matters.” (A modern paraphrase of his teaching.)
-27. Friedrich Nietzsche — “There are no facts, only interpretations.” (A compressed rendering of a passage in his notes.)
-28. Marie Curie — “Nothing in life is to be feared, it is only to be understood.” (Widely attributed; exact wording needs primary-source verification.)
-29. Ralph Waldo Emerson — “Nothing great was ever achieved without enthusiasm.”
-30. Steve Jobs — “Stay hungry. Stay foolish.”
+1. C.V. Raman — “The essence of science is independent thinking, hard work, and not equipment.”
+2. A.P.J. Abdul Kalam — “Excellence is a continuous process and not an accident.”
+3. Dr. B.R. Ambedkar — “Life should be great rather than long.”
+4. Bhagat Singh — “Merciless criticism and independent thinking are the two necessary traits of revolutionary thinking.”
+5. Kautilya — “Wealth slips away from the childish man who constantly consults the stars.”
+6. Charaka — “First examine the disease thoroughly, and only then choose the remedy.”
+7. Rabindranath Tagore — “You can't cross the sea merely by standing and staring at the water.”
+8. Satyajit Ray — “The only solutions that are ever worth anything are the solutions that people find themselves.”
+9. MS Dhoni — “Process is more important than results.”
+10. Viswanathan Anand — “If you make a mistake, do not let your opponent see what you are thinking—then he may overlook it.”
+11. N.R. Narayana Murthy — “Progress is often equal to the difference between mind and mindset.”
+12. Naval Ravikant — “Desire is a contract that you make with yourself to be unhappy until you get what you want.”
+13. Richard Feynman — “Reality must take precedence over public relations, for nature cannot be fooled.”
+14. Richard Feynman — “Study hard what interests you the most in the most undisciplined, irreverent and original manner possible.”
+15. Richard Hamming — “If you do not work on an important problem, it's unlikely you'll do important work.”
+16. Claude Shannon — “I just wondered how things were put together.”
+17. Linus Torvalds — “Talk is cheap. Show me the code.”
+18. Grace Hopper — “It is often easier to ask for forgiveness than to ask for permission.”
+19. Paul Graham — “The way to figure out what to work on is by working.”
+20. Jeff Bezos — “We are stubborn on vision. We are flexible on details.”
+21. Jensen Huang — “Greatness comes from character, and character isn't formed out of smart people—it's formed out of people who suffered.”
+22. Charlie Munger — “It is remarkable how much long-term advantage people like us have gotten by trying to be consistently not stupid, instead of trying to be very intelligent.”
+23. Howard Marks — “You can't predict. You can prepare.”
+24. Louis Pasteur — “In the fields of observation chance favors only the prepared mind.”
+25. Alexander Fleming — “One sometimes finds what one is not looking for.”
+26. William Osler — “Live neither in the past nor in the future, but let each day's work absorb your entire energies, and satisfy your widest ambition.”
+27. Daniel Kahneman — “Nothing in life is as important as you think it is, while you are thinking about it.”
+28. David Deutsch — “Problems are inevitable. Problems are soluble.”
+29. Marcus Aurelius — “If you are distressed by anything external, the pain is not due to the thing itself, but to your estimate of it; and this you have the power to revoke at any moment.”
+30. Michael Jordan — “I can accept failure, everyone fails at something. But I can't accept not trying.”
