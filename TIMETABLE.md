@@ -195,6 +195,14 @@
 
 ---
 
+## 📅 Daily Timetable — 17-Dec-2026 (Thursday) ✅ Updated
+* **09:00 AM – 10:00 AM:** ENT Lecture — AETCOM in ENT Practice: Doctor-Patient Communication (Faculty: Dr. Siva | Venue: Room 402)
+* **10:00 AM – 01:00 PM:** Clinical Posting — Community Medicine Clerkship-2 (Batch B, Venue: 506/IDSP Hall): Orientation to NTEP (10–11 AM, SGT 50/DOAP); Public Health visit to DOTS centre (11 AM–1 PM, SGT 51/DOAP, SGT 52/DOAP, SGT 53/DOAP) — UG Teaching Resident
+* **01:00 PM – 02:00 PM:** Ophthalmology Lecture — Non-infective Keratitis (Faculty: Dr. Twinkle | Venue: Room 302/402)
+* **02:00 PM – 03:00 PM:** FMT Lecture *(Conducted)*
+
+---
+
 ## 📅 Daily Timetable — 15-Dec-2026 (Tuesday) ✅ Updated
 * **08:00 AM – 09:00 AM:** Ophthalmology Lecture — Infective Keratitis (Faculty: Dr. Twinkle | Venue: Room 302/402)
 * **09:00 AM – 10:00 AM:** Obstetrics & Gynaecology (OBGY) Lecture — Abnormalities of Placenta and Umbilical Cord (OG 16.3) (Faculty: Dr. Madhavi | Venue: Room 402) — ❌ **CANCELLED** *(Did not happen)*
