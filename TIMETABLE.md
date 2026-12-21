@@ -197,7 +197,7 @@
 
 ## 📅 Daily Timetable — 21-Dec-2026 (Monday) ✅ Updated (CR Mitesh TNMC)
 * **09:00 AM – 10:00 AM:** Medicine Lecture — Autoimmune Disease — Pathophysiology & Genetic Basis (Faculty: Dr. Amey | Venue: Room 502) — ❌ **CANCELLED**
-* **10:00 AM – 01:00 PM:** Clinical Posting — Community Medicine Clerkship-2 (Batch B, Venue: 506/IDSP Hall): Family Adoption Program Visit 7,8,9 (10–11 AM, AETCOM/DOAP & SGT 60); Follow-up visit to Family 1,2,3 (11 AM–12 PM, AETCOM/DOAP & SGT 61); Multidisciplinary health camp (12–1 PM, AETCOM/DOAP & SGT 62) — UG Teaching Team
+* **10:00 AM – 01:00 PM:** Clinical Posting — Community Medicine Clerkship-2 (Batch B, Venue: IDSP): Biostats lecture series IV: 1. Correlation and Regression; 2. Common Statistical Fallacies (SGT 63, SGT 64, SGT 65) — Dr. Nikhil sir *(Moved from 22-Dec-2026)*
 * **01:00 PM – 02:00 PM:** General Surgery (SGD/SDL) — Enumerate prophylactic and therapeutic antibiotics (Faculty: Lect. Of Dr. RGP Unit | Venue: Room 502)
 * **02:00 PM – 03:00 PM:** FMT Lecture — Drowning: Types, pathophysiology, clinical features, post-mortem findings, diatom test & Gettler test (Faculty: Dr. Vaibhav Sharma | Venue: Room 402/502)
 * **03:00 PM – 04:00 PM:** Community Medicine Lecture — Descriptive Study (Faculty: Dr. Roshni mam | Venue: Room 302) ⚠️ **Venue changed to Room 302**
@@ -863,8 +863,8 @@
 * **19-Dec-2026 (Sat):** 10–11 AM Case presentation HTN (SGT 57/DOAP); 11 AM–12 PM Case presentation DM (SGT 58/DOAP); 12–1 PM Discussion on NCD & Seminar on Organ Donation (SGT 59/SDL 5/Integrated) — *UG Teaching Resident*
 
 ### Week 4 (21-Dec-2026 to 27-Dec-2026)
-* **21-Dec-2026 (Mon):** 10–11 AM Family Adoption Program Visit 7,8,9 (AETCOM/DOAP & SGT 60); 11 AM–12 PM Follow-up visit to Family 1,2,3 (AETCOM/DOAP & SGT 61); 12–1 PM Multidisciplinary health camp (AETCOM/DOAP & SGT 62) — *UG Teaching Team*
-* **22-Dec-2026 (Tue):** 10 AM–1 PM Biostats lecture series IV: 1. Correlation and Regression; 2. Common Statistical Fallacies (SGT 63, SGT 64, SGT 65) — *Dr. Nikhil Honale*
+* **21-Dec-2026 (Mon):** 10 AM–1 PM Biostats lecture series IV: 1. Correlation and Regression; 2. Common Statistical Fallacies (SGT 63, SGT 64, SGT 65) — *Dr. Nikhil sir (Venue: IDSP)* *(Moved from 22-Dec-2026)*
+* **22-Dec-2026 (Tue):** 10 AM–1 PM *(Originally Biostats lecture series IV — moved to 21-Dec-2026; awaiting confirmation on FAP Visit 7,8,9 swap)*
 * **23-Dec-2026 (Wed):** 10 AM–1 PM Visit to EIRC (Early Intervention and Rehabilitation Center for Children) (SGT 66/DOAP, SGT 67/DOAP, SGT 68/DOAP) — *UG Teaching Team*
 * **24-Dec-2026 (Thu):** 10 AM–1 PM FAP Seminar Presentation — *Dr. Khushi Agroya* *(Note: Chief has Microbiology Supplementary Exam)*
 * **25-Dec-2026 (Fri):** HOLIDAY
