@@ -195,6 +195,15 @@
 
 ---
 
+## 📅 Daily Timetable — 21-Dec-2026 (Monday) ✅ Updated (CR Mitesh TNMC)
+* **09:00 AM – 10:00 AM:** Medicine Lecture — Autoimmune Disease — Pathophysiology & Genetic Basis (Faculty: Dr. Amey | Venue: Room 502) — ❌ **CANCELLED**
+* **10:00 AM – 01:00 PM:** Clinical Posting — Community Medicine Clerkship-2 (Batch B, Venue: 506/IDSP Hall): Family Adoption Program Visit 7,8,9 (10–11 AM, AETCOM/DOAP & SGT 60); Follow-up visit to Family 1,2,3 (11 AM–12 PM, AETCOM/DOAP & SGT 61); Multidisciplinary health camp (12–1 PM, AETCOM/DOAP & SGT 62) — UG Teaching Team
+* **01:00 PM – 02:00 PM:** General Surgery (SGD/SDL) — Enumerate prophylactic and therapeutic antibiotics (Faculty: Lect. Of Dr. RGP Unit | Venue: Room 502)
+* **02:00 PM – 03:00 PM:** FMT Lecture — Drowning: Types, pathophysiology, clinical features, post-mortem findings, diatom test & Gettler test (Faculty: Dr. Vaibhav Sharma | Venue: Room 402/502)
+* **03:00 PM – 04:00 PM:** Community Medicine Lecture — Descriptive Study (Faculty: Dr. Roshni mam | Venue: Room 302) ⚠️ **Venue changed to Room 302**
+
+---
+
 ## 📅 Daily Timetable — 17-Dec-2026 (Thursday) ✅ Updated
 * **09:00 AM – 10:00 AM:** ENT Lecture — AETCOM in ENT Practice: Doctor-Patient Communication (Faculty: Dr. Siva | Venue: Room 402)
 * **10:00 AM – 01:00 PM:** Clinical Posting — Community Medicine Clerkship-2 (Batch B, Venue: 506/IDSP Hall): Orientation to NTEP (10–11 AM, SGT 50/DOAP); Public Health visit to DOTS centre (11 AM–1 PM, SGT 51/DOAP, SGT 52/DOAP, SGT 53/DOAP) — UG Teaching Resident
@@ -950,7 +959,7 @@
 * **Lecture 14 • 16-Dec-2026 (Wed, 3–4 PM)**
   - Topic: Diagnostic Approach in Liver Disease — CBC, LFT, Ascitic Fluid, Hepatitis Serology; Indications & Findings in USG, MRCP, ERCP
   - Faculty: Dr. Souhaan
-* **Lecture 15 • 21-Dec-2026 (Mon, 9–10 AM)**
+* **Lecture 15 • 21-Dec-2026 (Mon, 9–10 AM)** *(Cancelled on 21-Dec-2026)*
   - Topic: Autoimmune Disease — Pathophysiology & Genetic Basis
   - Faculty: Dr. Amey
 * **Lecture 16 • 23-Dec-2026 (Wed, 3–4 PM)**
