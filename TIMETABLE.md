@@ -195,6 +195,15 @@
 
 ---
 
+## 📅 Daily Timetable — 28-Dec-2026 (Monday) ⚠️ Updated (Cancelled Lectures)
+* **09:00 AM – 10:00 AM:** Medicine Lecture — Systemic Manifestations of Rheumatological Diseases — Diagnostic Workup, Treatment Plan & Patient Preference Incorporation (Faculty: Dr. Ajay | Venue: Room 502) — ❌ **CANCELLED** *(Did not happen)*
+* **10:00 AM – 01:00 PM:** Clinical Posting — Block 3 Posting Begins: Batch B — Psychiatry (2 wks) / Orthopaedics (2 wks)
+* **01:00 PM – 02:00 PM:** General Surgery (SGD/SDL) — Conduct of surgical audit and clinical research (Faculty: Lect. Of NAB Unit | Venue: Room 502) — ❌ **CANCELLED** *(Did not happen)*
+* **02:00 PM – 03:00 PM:** FMT Lecture — Anaesthetic Death and Mass Disaster (Faculty: Dr. Sharad Gaikwad | Venue: Room 402/502) — ❌ **CANCELLED** *(Did not happen)*
+* **03:00 PM – 04:00 PM:** Community Medicine Lecture (Venue: Room 402)
+
+---
+
 ## 📅 Daily Timetable — 21-Dec-2026 (Monday) ✅ Updated (CR Mitesh TNMC)
 * **09:00 AM – 10:00 AM:** Medicine Lecture — Autoimmune Disease — Pathophysiology & Genetic Basis (Faculty: Dr. Amey | Venue: Room 502) — ❌ **CANCELLED**
 * **10:00 AM – 01:00 PM:** Clinical Posting — Community Medicine Clerkship-2 (Batch B, Venue: IDSP): Biostats lecture series IV: 1. Correlation and Regression; 2. Common Statistical Fallacies (SGT 63, SGT 64, SGT 65) — Dr. Nikhil sir *(Moved from 22-Dec-2026)*
@@ -543,7 +552,7 @@
   - Faculty: Lect. Of Dr. RGP Unit
   - Venue: Room 502
 
-* **28-Dec-2026 (Mon) • 01:00 PM – 02:00 PM**
+* **28-Dec-2026 (Mon) • 01:00 PM – 02:00 PM** *(Cancelled on 28-Dec-2026)*
   - Topic: Conduct of surgical audit and clinical research
   - Faculty: Lect. Of NAB Unit
   - Venue: Room 502
@@ -965,7 +974,7 @@
 * **Lecture 16 • 23-Dec-2026 (Wed, 3–4 PM)**
   - Topic: Arthritis — Pathophysiology, Etiology, Classification, Presenting Features & Approach to Joint Pain
   - Faculty: Dr. Chaitanya
-* **Lecture 17 • 28-Dec-2026 (Mon, 9–10 AM)**
+* **Lecture 17 • 28-Dec-2026 (Mon, 9–10 AM)** *(Cancelled on 28-Dec-2026)*
   - Topic: Systemic Manifestations of Rheumatological Diseases — Diagnostic Workup, Treatment Plan & Patient Preference Incorporation
   - Faculty: Dr. Ajay
 * **Lecture 18 • 30-Dec-2026 (Wed, 3–4 PM)**
@@ -1385,7 +1394,7 @@
   - Topic: 6 ExaminationofWeapons 01:00pmto 2:00pm
   - Faculty: Dr. ChetnaVerma
 
-* **Session 24 • 28-Dec-2026 (Mon) — Theory Lecture**
+* **Session 24 • 28-Dec-2026 (Mon) — Theory Lecture** *(Cancelled on 28-Dec-2026)*
   - Time: 2:00 PM – 3:00 PM
   - Topic: 6 AnaestheticDeathandMass Disaster
   - Faculty: Dr. SharadGaikwad
