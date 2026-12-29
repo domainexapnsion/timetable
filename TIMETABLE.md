@@ -195,6 +195,16 @@
 
 ---
 
+## 📅 Daily Timetable — 29-Dec-2026 (Tuesday) ⚠️ Updated (OBGY Cancelled)
+* **08:00 AM – 09:00 AM:** Ophthalmology Lecture — Eye donation, Eye banking (Faculty: Dr. Rashmi | Venue: Room 302/402)
+* **09:00 AM – 10:00 AM:** Obstetrics & Gynaecology (OBGY) Lecture — Infections in Pregnancy: TORCH, Malaria, UTI (OG 12.5) (Faculty: Dr. Jinal | Venue: Room 402) — ❌ **CANCELLED** *(Did not happen)*
+* **10:00 AM – 01:00 PM:** Clinical Posting — Block 3: Batch B — Psychiatry (2 wks) / Orthopaedics (2 wks)
+* **01:00 PM – 02:00 PM:** Community Medicine Lecture (Venue: Room 402)
+* **02:00 PM – 03:00 PM:** ENT Lecture — Physiology of Nose and Paranasal Sinuses (Faculty: Dr. Rohan Fuladi | Venue: Room 402)
+* **03:00 PM – 04:00 PM:** Paediatrics — Not conducted (Awaiting schedule / Not commenced)
+
+---
+
 ## 📅 Daily Timetable — 28-Dec-2026 (Monday) ⚠️ Updated (Cancelled Lectures)
 * **09:00 AM – 10:00 AM:** Medicine Lecture — Systemic Manifestations of Rheumatological Diseases — Diagnostic Workup, Treatment Plan & Patient Preference Incorporation (Faculty: Dr. Ajay | Venue: Room 502) — ❌ **CANCELLED** *(Did not happen)*
 * **10:00 AM – 01:00 PM:** Clinical Posting — Block 3 Posting Begins: Batch B — Psychiatry (2 wks) / Orthopaedics (2 wks)
@@ -1181,7 +1191,7 @@
 * **Lecture 13 • 23-Dec-2026 (Wed, 2–3 PM)**
   - Topic: Diabetes in Pregnancy (Gestational & Pre-gestational) (OG 12.3)
   - Faculty: Dr. Kartik
-* **Lecture 14 • 29-Dec-2026 (Tue, 9–10 AM)**
+* **Lecture 14 • 29-Dec-2026 (Tue, 9–10 AM)** *(Cancelled on 29-Dec-2026)*
   - Topic: Infections in Pregnancy: TORCH, Malaria, UTI (OG 12.5)
   - Faculty: Dr. Jinal
 * **Lecture 15 • 30-Dec-2026 (Wed, 2–3 PM)**
