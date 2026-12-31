@@ -195,6 +195,15 @@
 
 ---
 
+## 📅 Daily Timetable — 30-Dec-2026 (Wednesday) ⚠️ Updated (Posting Only — All Lectures Cancelled)
+* **09:00 AM – 10:00 AM:** General Surgery Lecture — Principles of Safe General Surgery (Faculty: Dr. C. Deshpande) — ❌ **CANCELLED** *(Did not happen)*
+* **10:00 AM – 01:00 PM:** Clinical Posting — Block 3: Batch B — Psychiatry (2 wks) / Orthopaedics (2 wks) — ✅ *(Happened)*
+* **01:00 PM – 02:00 PM:** FMT Lecture — Virginity, Pregnancy and Delivery: Medicolegal aspects, signs of pregnancy, precipitate labour, superfoetation, superfecundation & recent/remote delivery (Faculty: Dr. Digvijay Jadhav | Venue: Room 402/502) — ❌ **CANCELLED** *(Did not happen)*
+* **02:00 PM – 03:00 PM:** Obstetrics & Gynaecology (OBGY) Lecture — Hepatic Disorders in Pregnancy (OG 12.6) (Faculty: Dr. Manisha | Venue: Room 502) — ❌ **CANCELLED** *(Did not happen)*
+* **03:00 PM – 04:00 PM:** Medicine Lecture — SDL 3 — Distinguishing Features of Articular vs Periarticular Diseases & Indications for Arthrocentesis (Faculty: Dr. Vikas | Venue: Room 502/302) — ❌ **CANCELLED** *(Did not happen)*
+
+---
+
 ## 📅 Daily Timetable — 29-Dec-2026 (Tuesday) ⚠️ Updated (OBGY & ENT Cancelled)
 * **08:00 AM – 09:00 AM:** Ophthalmology Lecture — Eye donation, Eye banking (Faculty: Dr. Rashmi | Venue: Room 302/402)
 * **09:00 AM – 10:00 AM:** Obstetrics & Gynaecology (OBGY) Lecture — Infections in Pregnancy: TORCH, Malaria, UTI (OG 12.5) (Faculty: Dr. Jinal | Venue: Room 402) — ❌ **CANCELLED** *(Did not happen)*
@@ -415,7 +424,7 @@
   - Topic: Management of Post Op Pain and Chronic Pain
   - Faculty: Dr. C. Deshpande
 
-* **Lecture 09 • 30-Dec-2026 (Wed)**
+* **Lecture 09 • 30-Dec-2026 (Wed)** *(Cancelled on 30-Dec-2026)*
   - Topic: Principles of Safe General Surgery
   - Faculty: Dr. C. Deshpande
 
@@ -987,7 +996,7 @@
 * **Lecture 17 • 28-Dec-2026 (Mon, 9–10 AM)** *(Cancelled on 28-Dec-2026)*
   - Topic: Systemic Manifestations of Rheumatological Diseases — Diagnostic Workup, Treatment Plan & Patient Preference Incorporation
   - Faculty: Dr. Ajay
-* **Lecture 18 • 30-Dec-2026 (Wed, 3–4 PM)**
+* **Lecture 18 • 30-Dec-2026 (Wed, 3–4 PM)** *(Cancelled on 30-Dec-2026)*
   - Topic: SDL 3 — Distinguishing Features of Articular vs Periarticular Diseases & Indications for Arthrocentesis
   - Faculty: Dr. Vikas
 * **Lecture 19 • 04-Jan-2027 (Mon, 9–10 AM)**
@@ -1194,7 +1203,7 @@
 * **Lecture 14 • 29-Dec-2026 (Tue, 9–10 AM)** *(Cancelled on 29-Dec-2026)*
   - Topic: Infections in Pregnancy: TORCH, Malaria, UTI (OG 12.5)
   - Faculty: Dr. Jinal
-* **Lecture 15 • 30-Dec-2026 (Wed, 2–3 PM)**
+* **Lecture 15 • 30-Dec-2026 (Wed, 2–3 PM)** *(Cancelled on 30-Dec-2026)*
   - Topic: Hepatic Disorders in Pregnancy (OG 12.6)
   - Faculty: Dr. Manisha
 * **Lecture 16 • 05-Jan-2027 (Tue, 9–10 AM)**
@@ -1409,7 +1418,7 @@
   - Topic: 6 AnaestheticDeathandMass Disaster
   - Faculty: Dr. SharadGaikwad
 
-* **Session 25 • 30-Dec-2026 (Wed) — Theory Lecture**
+* **Session 25 • 30-Dec-2026 (Wed) — Theory Lecture** *(Cancelled on 30-Dec-2026)*
   - Time: 01:00 PM – 02:00 PM
   - Topic: 6Virginity,Pregnancyand 01:00pmto Delivery                     2:00pm Discussthemedicolegal aspectsofvirginity,pregnancy anddelivery,signsof pregnancy,precipitatelabour superfoetation,super fecundationandsignsof recentandremotedeliveryin livinganddead
   - Faculty: Dr. DigvijayJadhav
